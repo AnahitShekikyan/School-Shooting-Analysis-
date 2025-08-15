@@ -1,27 +1,59 @@
-## Get the data
+# School Shooting Analysis
 
-[Download here](https://github.com/cnnlabs/cnn-school-shooting-data/blob/master/dataset.csv)
+## Overview
+An exploratory and predictive analysis of U.S. school shooting incidents using clustering and time series models.  
+The project aims to address a critical societal issue, generate public interest, promote interdisciplinary collaboration, and contribute to real-world impact.
 
-## The story
+## Objective
+The analysis focuses on:
+- Identifying patterns and similarities among incidents.
+- Detecting changes in frequency and distribution over time.
+- Providing visualizations for public awareness and academic research.
 
-Since 2009, at least 177 of America’s schools experienced a shooting. These tragedies are as diverse as our nation, but the depth of trauma is hard to convey. There is no standard definition for what qualifies as a school shooting in the US. Nor is there a universally accepted database. So CNN built our own. We examined 10 years of shootings on K-12 campuses and found two sobering truths: School shootings are increasing, and no type of community is spared.
+## Data Source
+**Source**: [School Shooting Data on Kaggle](https://www.kaggle.com/)  
+**Provider**: CNN, with data compiled from:
+- Open-source databases
+- News reports
+- Police records
+- School websites
+- Northwestern Institute on Complex Systems (NICO) data (2009–2013)
 
-[Read the story here](http://cnn.com/schoolshootings)
+**Inclusion Criteria**:
+- At least one person shot (excluding the shooter) on school property.
+- Locations include buildings, athletic fields, parking lots, stadiums, and buses.
+- Accidental discharges and BB gun injuries included if criteria are met.
 
-If your school experienced a shooting that isn’t listed here, contact us using the form [here at the foot of the story](http://cnn.com/interactive/2019/07/us/ten-years-of-school-shootings-trnd/#methodology).
+**Exclusions**:
+- Incidents where the sole shooter was law enforcement or a security officer.
 
+**Notes**:
+- Race column represents the largest racial demographic in the student body; may not indicate a majority.
+- Missing values indicate that an estimate could not be determined.
+
+**License**: MIT License
 
 ## Methodology
+1. **Exploratory Data Analysis (EDA)**:
+   - Statistical summaries
+   - Incident frequency charts
+   - Geospatial mapping
 
-CNN reviewed hundreds of reported shootings at K-12 schools from 2009 until 2018. To compile our dataset, we primarily relied on open-source databases, news reports, calls to police departments, information on school websites and 2009-2013 data provided by the Northwestern Institute on Complex Systems (NICO).
+2. **Modeling**:
+   - **Clustering models** to group incidents by characteristics.
+   - **Time series models** to analyze trends over time.
+   - **Optional classification models** based on data quality and requirements.
 
-Since there is no single definition for what qualifies as a school shooting, our team set the following parameters: The shooting must involve at least one person being shot (not including the shooter); and the shooting must occur on school property, which includes but is not limited to, buildings, athletic fields, parking lots, stadiums and buses. Our count includes accidental discharge of a firearm as long as the first two parameters are met, except in instances where the sole shooter is law enforcement or a security officer. Our count also includes injuries sustained from BB guns, since the Consumer Product Safety Commission has identified them as potentially lethal.
+3. **Visualization**:
+   - Heatmaps for geographic concentration
+   - Trend lines for temporal analysis
+   - Cluster plots for grouping insights
 
-The `race` column is  an estimate of the largest racial demographic among the student body. That demographic does not necessarily constitute a majority.
+## Tools and Libraries
+- Python 3.x
+- Pandas, NumPy
+- Matplotlib, Seaborn
+- Scikit-learn
+- Jupyter Notebook
 
-Where no value is present, an estimate was not able to be made.
-
-## License
-
-This data is licensed under the MIT license.
-
+## Project Structure
