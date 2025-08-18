@@ -1,0 +1,4172 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9e502643d6d0be730508da670d504bea {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9e502643d6d0be730508da670d504bea" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9e502643d6d0be730508da670d504bea = L.map(
+                "map_9e502643d6d0be730508da670d504bea",
+                {
+                    center: [37.8, -96.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_76ec57c8eb70267613252b202656e78a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_76ec57c8eb70267613252b202656e78a.addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+            var circle_marker_5e1602b93ea7b5ad4beb884293ddd7f3 = L.circleMarker(
+                [39.6681, -75.5849],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_57119bfec6960c497a7b339e818a1e65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2855d91aa1efded8bbf5a70edfed7a19 = $(`<div id="html_2855d91aa1efded8bbf5a70edfed7a19" style="width: 100.0%; height: 100.0%;">William Penn High School (2009)</div>`)[0];
+                popup_57119bfec6960c497a7b339e818a1e65.setContent(html_2855d91aa1efded8bbf5a70edfed7a19);
+            
+        
+
+        circle_marker_5e1602b93ea7b5ad4beb884293ddd7f3.bindPopup(popup_57119bfec6960c497a7b339e818a1e65)
+        ;
+
+        
+    
+    
+            var circle_marker_045711fc4f8eb8204f270cc60b565170 = L.circleMarker(
+                [41.8399, -87.6175],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_95f3f3e17fb1229e5e05ca0d029e720b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c0fc872a07d9046347f1844b5e3ed5c9 = $(`<div id="html_c0fc872a07d9046347f1844b5e3ed5c9" style="width: 100.0%; height: 100.0%;">Dunbar Vocational Career Academy (2009)</div>`)[0];
+                popup_95f3f3e17fb1229e5e05ca0d029e720b.setContent(html_c0fc872a07d9046347f1844b5e3ed5c9);
+            
+        
+
+        circle_marker_045711fc4f8eb8204f270cc60b565170.bindPopup(popup_95f3f3e17fb1229e5e05ca0d029e720b)
+        ;
+
+        
+    
+    
+            var circle_marker_fd0f324033e4c92df41dfa36b9cbdf78 = L.circleMarker(
+                [38.5657, -90.1651],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b19535422a2dfbe2911e1c5b824c76d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_be1a6ac11bd5a52e5cbb9d4a69261d3a = $(`<div id="html_be1a6ac11bd5a52e5cbb9d4a69261d3a" style="width: 100.0%; height: 100.0%;">Cahokia High School (2009)</div>`)[0];
+                popup_b19535422a2dfbe2911e1c5b824c76d5.setContent(html_be1a6ac11bd5a52e5cbb9d4a69261d3a);
+            
+        
+
+        circle_marker_fd0f324033e4c92df41dfa36b9cbdf78.bindPopup(popup_b19535422a2dfbe2911e1c5b824c76d5)
+        ;
+
+        
+    
+    
+            var circle_marker_82e80d9175300068e07fff4144ee1056 = L.circleMarker(
+                [35.8315, -78.3118],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ced27d964fa2681565933e1ff6dba771 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2986e9be272df10aa2c651e8dd0811a4 = $(`<div id="html_2986e9be272df10aa2c651e8dd0811a4" style="width: 100.0%; height: 100.0%;">Zebulon Middle School (2009)</div>`)[0];
+                popup_ced27d964fa2681565933e1ff6dba771.setContent(html_2986e9be272df10aa2c651e8dd0811a4);
+            
+        
+
+        circle_marker_82e80d9175300068e07fff4144ee1056.bindPopup(popup_ced27d964fa2681565933e1ff6dba771)
+        ;
+
+        
+    
+    
+            var circle_marker_53bb223bb8f9b94c7948208cd764c43b = L.circleMarker(
+                [42.383593, -83.1139767],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ff1864cfb799b855034e2864f097dcba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_662a897b5438027a2269797ee230e19b = $(`<div id="html_662a897b5438027a2269797ee230e19b" style="width: 100.0%; height: 100.0%;">Central High School (2009)</div>`)[0];
+                popup_ff1864cfb799b855034e2864f097dcba.setContent(html_662a897b5438027a2269797ee230e19b);
+            
+        
+
+        circle_marker_53bb223bb8f9b94c7948208cd764c43b.bindPopup(popup_ff1864cfb799b855034e2864f097dcba)
+        ;
+
+        
+    
+    
+            var circle_marker_e715df53179eef620eee1482f8886573 = L.circleMarker(
+                [35.0843, -78.9917],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_11c6ba92d126a08e9489e33f11229b21 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52ef525c9e39a64a50cad083a278a5c2 = $(`<div id="html_52ef525c9e39a64a50cad083a278a5c2" style="width: 100.0%; height: 100.0%;">Westover High School (2009)</div>`)[0];
+                popup_11c6ba92d126a08e9489e33f11229b21.setContent(html_52ef525c9e39a64a50cad083a278a5c2);
+            
+        
+
+        circle_marker_e715df53179eef620eee1482f8886573.bindPopup(popup_11c6ba92d126a08e9489e33f11229b21)
+        ;
+
+        
+    
+    
+            var circle_marker_e00f190c58a9fff2c016c2609c6bd7d3 = L.circleMarker(
+                [37.5302, -77.413],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b33065d1a5836efe64859142b95e1bd7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5cb68c68814c7df84b21fdacc8a87119 = $(`<div id="html_5cb68c68814c7df84b21fdacc8a87119" style="width: 100.0%; height: 100.0%;">Chimborazo Elementary School (2009)</div>`)[0];
+                popup_b33065d1a5836efe64859142b95e1bd7.setContent(html_5cb68c68814c7df84b21fdacc8a87119);
+            
+        
+
+        circle_marker_e00f190c58a9fff2c016c2609c6bd7d3.bindPopup(popup_b33065d1a5836efe64859142b95e1bd7)
+        ;
+
+        
+    
+    
+            var circle_marker_000c4c8df0667b1173c06956c3bd01bb = L.circleMarker(
+                [38.0705, -84.5348],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_8da4fa1eeacdad5e72c1ea1cf0327379 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9bd5b22f148cddddfbb44d617754f98e = $(`<div id="html_9bd5b22f148cddddfbb44d617754f98e" style="width: 100.0%; height: 100.0%;">Leestown Middle School (2009)</div>`)[0];
+                popup_8da4fa1eeacdad5e72c1ea1cf0327379.setContent(html_9bd5b22f148cddddfbb44d617754f98e);
+            
+        
+
+        circle_marker_000c4c8df0667b1173c06956c3bd01bb.bindPopup(popup_8da4fa1eeacdad5e72c1ea1cf0327379)
+        ;
+
+        
+    
+    
+            var circle_marker_39f6b747dbf88fa1996c81908aa45267 = L.circleMarker(
+                [42.5803, -92.8847],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_fe7259e8027a158cf5af29ed791fc8f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3575f02f1b314750f798491fe447aea = $(`<div id="html_c3575f02f1b314750f798491fe447aea" style="width: 100.0%; height: 100.0%;">Aplington-Parkersburg High School (2009)</div>`)[0];
+                popup_fe7259e8027a158cf5af29ed791fc8f5.setContent(html_c3575f02f1b314750f798491fe447aea);
+            
+        
+
+        circle_marker_39f6b747dbf88fa1996c81908aa45267.bindPopup(popup_fe7259e8027a158cf5af29ed791fc8f5)
+        ;
+
+        
+    
+    
+            var circle_marker_a201c647a5cb10860a67619fd9120e0a = L.circleMarker(
+                [40.996241, -72.529205],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_3ba7d7bbe7bb68ac486bcbe31569e889 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_039e71a71e7a41e8caa76516d479e5fb = $(`<div id="html_039e71a71e7a41e8caa76516d479e5fb" style="width: 100.0%; height: 100.0%;">Mattituck High School (2009)</div>`)[0];
+                popup_3ba7d7bbe7bb68ac486bcbe31569e889.setContent(html_039e71a71e7a41e8caa76516d479e5fb);
+            
+        
+
+        circle_marker_a201c647a5cb10860a67619fd9120e0a.bindPopup(popup_3ba7d7bbe7bb68ac486bcbe31569e889)
+        ;
+
+        
+    
+    
+            var circle_marker_60b226ef9b5a86b8af0ff80d3eb76fa4 = L.circleMarker(
+                [33.778933, -118.141537],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_3dac14652c810361800ba903ebda2550 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6772e04385c5ca01a19ec614ae9ff7f8 = $(`<div id="html_6772e04385c5ca01a19ec614ae9ff7f8" style="width: 100.0%; height: 100.0%;">Wilson High School (2009)</div>`)[0];
+                popup_3dac14652c810361800ba903ebda2550.setContent(html_6772e04385c5ca01a19ec614ae9ff7f8);
+            
+        
+
+        circle_marker_60b226ef9b5a86b8af0ff80d3eb76fa4.bindPopup(popup_3dac14652c810361800ba903ebda2550)
+        ;
+
+        
+    
+    
+            var circle_marker_6541708c559d8af41e0de95e125cec51 = L.circleMarker(
+                [42.0672, -71.0436],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_59d8fc59e189590d1723d9a650934a86 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_093c9a7600681b9b0eb1676eab9d3045 = $(`<div id="html_093c9a7600681b9b0eb1676eab9d3045" style="width: 100.0%; height: 100.0%;">Brockton High School (2009)</div>`)[0];
+                popup_59d8fc59e189590d1723d9a650934a86.setContent(html_093c9a7600681b9b0eb1676eab9d3045);
+            
+        
+
+        circle_marker_6541708c559d8af41e0de95e125cec51.bindPopup(popup_59d8fc59e189590d1723d9a650934a86)
+        ;
+
+        
+    
+    
+            var circle_marker_22f86d4b4ae4ff74231a3a059bfa26cb = L.circleMarker(
+                [32.503605, -93.77398],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_6383a10e4477c80b69f0b3ae0a69e576 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6502b40174e495b220f495356f87b807 = $(`<div id="html_6502b40174e495b220f495356f87b807" style="width: 100.0%; height: 100.0%;">Booker T. Washington High School (2009)</div>`)[0];
+                popup_6383a10e4477c80b69f0b3ae0a69e576.setContent(html_6502b40174e495b220f495356f87b807);
+            
+        
+
+        circle_marker_22f86d4b4ae4ff74231a3a059bfa26cb.bindPopup(popup_6383a10e4477c80b69f0b3ae0a69e576)
+        ;
+
+        
+    
+    
+            var circle_marker_4b993930b8019a47908e1d3278fb6b7e = L.circleMarker(
+                [32.5866695, -88.1881261],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_7e0a42a40d6d35f8714e29bc67d632f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1485264e54e1d5f7c1d98e12f4c7140b = $(`<div id="html_1485264e54e1d5f7c1d98e12f4c7140b" style="width: 100.0%; height: 100.0%;">Livingston High School (2010)</div>`)[0];
+                popup_7e0a42a40d6d35f8714e29bc67d632f4.setContent(html_1485264e54e1d5f7c1d98e12f4c7140b);
+            
+        
+
+        circle_marker_4b993930b8019a47908e1d3278fb6b7e.bindPopup(popup_7e0a42a40d6d35f8714e29bc67d632f4)
+        ;
+
+        
+    
+    
+            var circle_marker_13e63375f9c517bdacdbed5e6f7f625a = L.circleMarker(
+                [34.740322, -86.741148],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_61497700e676da7549e2d4d741c7d082 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f59f821aa59aa9f1b4e0ba0ad1a318d = $(`<div id="html_6f59f821aa59aa9f1b4e0ba0ad1a318d" style="width: 100.0%; height: 100.0%;">Discovery Middle School (2010)</div>`)[0];
+                popup_61497700e676da7549e2d4d741c7d082.setContent(html_6f59f821aa59aa9f1b4e0ba0ad1a318d);
+            
+        
+
+        circle_marker_13e63375f9c517bdacdbed5e6f7f625a.bindPopup(popup_61497700e676da7549e2d4d741c7d082)
+        ;
+
+        
+    
+    
+            var circle_marker_e9b74b5ac15e4ac9a71fec7e6f692285 = L.circleMarker(
+                [36.011183, -83.959204],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_472883f3b2938a132d0899e01f9ac62d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_69fa8ac9d5c30ad7ed4e04b9efa2d166 = $(`<div id="html_69fa8ac9d5c30ad7ed4e04b9efa2d166" style="width: 100.0%; height: 100.0%;">Inskip Elementary School (2010)</div>`)[0];
+                popup_472883f3b2938a132d0899e01f9ac62d.setContent(html_69fa8ac9d5c30ad7ed4e04b9efa2d166);
+            
+        
+
+        circle_marker_e9b74b5ac15e4ac9a71fec7e6f692285.bindPopup(popup_472883f3b2938a132d0899e01f9ac62d)
+        ;
+
+        
+    
+    
+            var circle_marker_58945a29270ee260d1cdc50585a3b263 = L.circleMarker(
+                [39.5869, -105.102],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_98c4e4277b7887a94d3346255f16500a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c2970d61811164a81a625ad963dded1 = $(`<div id="html_7c2970d61811164a81a625ad963dded1" style="width: 100.0%; height: 100.0%;">Deer Creek Middle School (2010)</div>`)[0];
+                popup_98c4e4277b7887a94d3346255f16500a.setContent(html_7c2970d61811164a81a625ad963dded1);
+            
+        
+
+        circle_marker_58945a29270ee260d1cdc50585a3b263.bindPopup(popup_98c4e4277b7887a94d3346255f16500a)
+        ;
+
+        
+    
+    
+            var circle_marker_56f4e573e48087be7e7f3ef2ea0e6a9e = L.circleMarker(
+                [47.187336, -122.451219],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_fd322269bdee2a4a040fb801631b1da2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_71cc544bf3adcc1166b78af642d14f63 = $(`<div id="html_71cc544bf3adcc1166b78af642d14f63" style="width: 100.0%; height: 100.0%;">Birney Elementary School (2010)</div>`)[0];
+                popup_fd322269bdee2a4a040fb801631b1da2.setContent(html_71cc544bf3adcc1166b78af642d14f63);
+            
+        
+
+        circle_marker_56f4e573e48087be7e7f3ef2ea0e6a9e.bindPopup(popup_fd322269bdee2a4a040fb801631b1da2)
+        ;
+
+        
+    
+    
+            var circle_marker_24529a39db1a7825e185a0aa0e346800 = L.circleMarker(
+                [33.954604, -118.209757],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_93aec0637f12a25b3abc0cf961924530 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_934e5e16ca81598a2ae59daaf6188753 = $(`<div id="html_934e5e16ca81598a2ae59daaf6188753" style="width: 100.0%; height: 100.0%;">South Gate High School (2010)</div>`)[0];
+                popup_93aec0637f12a25b3abc0cf961924530.setContent(html_934e5e16ca81598a2ae59daaf6188753);
+            
+        
+
+        circle_marker_24529a39db1a7825e185a0aa0e346800.bindPopup(popup_93aec0637f12a25b3abc0cf961924530)
+        ;
+
+        
+    
+    
+            var circle_marker_7377dc1c05001612beeeb5b249207bf2 = L.circleMarker(
+                [36.686184, -121.595961],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4bf86571910abd13795d7c863d93747a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7c4a46f82c9dbc7ee3775ad428580498 = $(`<div id="html_7c4a46f82c9dbc7ee3775ad428580498" style="width: 100.0%; height: 100.0%;">Alisal High School (2010)</div>`)[0];
+                popup_4bf86571910abd13795d7c863d93747a.setContent(html_7c4a46f82c9dbc7ee3775ad428580498);
+            
+        
+
+        circle_marker_7377dc1c05001612beeeb5b249207bf2.bindPopup(popup_4bf86571910abd13795d7c863d93747a)
+        ;
+
+        
+    
+    
+            var circle_marker_5fc3983f73bfd747bee607bec7f956f5 = L.circleMarker(
+                [33.14836, -117.311227],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_19030ce85ef2e556aadcc4e94aacded7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92ff99f06d97c767ac3d3020c2a5f231 = $(`<div id="html_92ff99f06d97c767ac3d3020c2a5f231" style="width: 100.0%; height: 100.0%;">Kelly Elementary School (2010)</div>`)[0];
+                popup_19030ce85ef2e556aadcc4e94aacded7.setContent(html_92ff99f06d97c767ac3d3020c2a5f231);
+            
+        
+
+        circle_marker_5fc3983f73bfd747bee607bec7f956f5.bindPopup(popup_19030ce85ef2e556aadcc4e94aacded7)
+        ;
+
+        
+    
+    
+            var circle_marker_05a37f8c0d3662f10c69024c0bbbd16d = L.circleMarker(
+                [41.203481, -96.146049],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_fdacc7d2fea8ea2719a6818e4ebfb4a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d38c011f557ad113b2ba0e8b094c4770 = $(`<div id="html_d38c011f557ad113b2ba0e8b094c4770" style="width: 100.0%; height: 100.0%;">Millard South High School (2011)</div>`)[0];
+                popup_fdacc7d2fea8ea2719a6818e4ebfb4a9.setContent(html_d38c011f557ad113b2ba0e8b094c4770);
+            
+        
+
+        circle_marker_05a37f8c0d3662f10c69024c0bbbd16d.bindPopup(popup_fdacc7d2fea8ea2719a6818e4ebfb4a9)
+        ;
+
+        
+    
+    
+            var circle_marker_dc6028af2aa50f25e955551180c0fd67 = L.circleMarker(
+                [33.866372, -118.296334],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f661d5e522db3faccc69b20693de20ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70fc34b9a6ae8ed7201327b2f9962a6d = $(`<div id="html_70fc34b9a6ae8ed7201327b2f9962a6d" style="width: 100.0%; height: 100.0%;">Gardena High School (2011)</div>`)[0];
+                popup_f661d5e522db3faccc69b20693de20ed.setContent(html_70fc34b9a6ae8ed7201327b2f9962a6d);
+            
+        
+
+        circle_marker_dc6028af2aa50f25e955551180c0fd67.bindPopup(popup_f661d5e522db3faccc69b20693de20ed)
+        ;
+
+        
+    
+    
+            var circle_marker_fcdb4e38e74e817b20b28b578e83fff4 = L.circleMarker(
+                [38.735106, -120.779419],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b3260c23e161a2f145dcc96e86ceb584 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36a7ee25d630db49a75c6f8413c9537c = $(`<div id="html_36a7ee25d630db49a75c6f8413c9537c" style="width: 100.0%; height: 100.0%;">Louisiana Schnell Elementary School (2011)</div>`)[0];
+                popup_b3260c23e161a2f145dcc96e86ceb584.setContent(html_36a7ee25d630db49a75c6f8413c9537c);
+            
+        
+
+        circle_marker_fcdb4e38e74e817b20b28b578e83fff4.bindPopup(popup_b3260c23e161a2f145dcc96e86ceb584)
+        ;
+
+        
+    
+    
+            var circle_marker_bb666412b1559941234cd031627ecbe4 = L.circleMarker(
+                [39.4191001, -86.429335],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_a78d07aa524df543ba5cb50da0c746ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_857a7e26a8321a62a89f0bde67933a38 = $(`<div id="html_857a7e26a8321a62a89f0bde67933a38" style="width: 100.0%; height: 100.0%;">Martinsville West Middle School (2011)</div>`)[0];
+                popup_a78d07aa524df543ba5cb50da0c746ed.setContent(html_857a7e26a8321a62a89f0bde67933a38);
+            
+        
+
+        circle_marker_bb666412b1559941234cd031627ecbe4.bindPopup(popup_a78d07aa524df543ba5cb50da0c746ed)
+        ;
+
+        
+    
+    
+            var circle_marker_29d86bb10a6157c8d48e8c805a838146 = L.circleMarker(
+                [29.65721, -95.368037],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_71fba9df9ba37f36aa27183bcce5f253 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4cd8c9593f1d1f76490f568a25c4e0b1 = $(`<div id="html_4cd8c9593f1d1f76490f568a25c4e0b1" style="width: 100.0%; height: 100.0%;">Worthing High School (2011)</div>`)[0];
+                popup_71fba9df9ba37f36aa27183bcce5f253.setContent(html_4cd8c9593f1d1f76490f568a25c4e0b1);
+            
+        
+
+        circle_marker_29d86bb10a6157c8d48e8c805a838146.bindPopup(popup_71fba9df9ba37f36aa27183bcce5f253)
+        ;
+
+        
+    
+    
+            var circle_marker_83656cbb78a3419a1aa84bc91185562a = L.circleMarker(
+                [28.673157, -81.494124],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_cef3ad4566dc7e30256cc617383d28c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b92e97b35af05e2739af70f6fddbfa9c = $(`<div id="html_b92e97b35af05e2739af70f6fddbfa9c" style="width: 100.0%; height: 100.0%;">Sheeler Charter High School (2011)</div>`)[0];
+                popup_cef3ad4566dc7e30256cc617383d28c2.setContent(html_b92e97b35af05e2739af70f6fddbfa9c);
+            
+        
+
+        circle_marker_83656cbb78a3419a1aa84bc91185562a.bindPopup(popup_cef3ad4566dc7e30256cc617383d28c2)
+        ;
+
+        
+    
+    
+            var circle_marker_aab649429fb92f28a666e3e92930a597 = L.circleMarker(
+                [29.800326, -95.341835],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c7b3ffc7677584e67251ff537f6feadf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b01c9e921b731ac680c8216b0e1bfdda = $(`<div id="html_b01c9e921b731ac680c8216b0e1bfdda" style="width: 100.0%; height: 100.0%;">Ross Elementary School (2011)</div>`)[0];
+                popup_c7b3ffc7677584e67251ff537f6feadf.setContent(html_b01c9e921b731ac680c8216b0e1bfdda);
+            
+        
+
+        circle_marker_aab649429fb92f28a666e3e92930a597.bindPopup(popup_c7b3ffc7677584e67251ff537f6feadf)
+        ;
+
+        
+    
+    
+            var circle_marker_68bb53831db6838ee7d6974836dba6ab = L.circleMarker(
+                [21.400303, -157.961977],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d61608e18086fd47637a60c8194b066a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b7fff43acd78f65a4160cf5d841d273 = $(`<div id="html_4b7fff43acd78f65a4160cf5d841d273" style="width: 100.0%; height: 100.0%;">Highlands Intermediate School (2011)</div>`)[0];
+                popup_d61608e18086fd47637a60c8194b066a.setContent(html_4b7fff43acd78f65a4160cf5d841d273);
+            
+        
+
+        circle_marker_68bb53831db6838ee7d6974836dba6ab.bindPopup(popup_d61608e18086fd47637a60c8194b066a)
+        ;
+
+        
+    
+    
+            var circle_marker_6b5b5ca0b5300398213e5fa32899f816 = L.circleMarker(
+                [47.921823, -122.236522],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f31f8f309ffda33751feb8970aa50a7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed1613d342d757cca466336aaa928a2d = $(`<div id="html_ed1613d342d757cca466336aaa928a2d" style="width: 100.0%; height: 100.0%;">Horizon Elementary School (2011)</div>`)[0];
+                popup_f31f8f309ffda33751feb8970aa50a7b.setContent(html_ed1613d342d757cca466336aaa928a2d);
+            
+        
+
+        circle_marker_6b5b5ca0b5300398213e5fa32899f816.bindPopup(popup_f31f8f309ffda33751feb8970aa50a7b)
+        ;
+
+        
+    
+    
+            var circle_marker_c14df18ce63e830c685a0bcf76329066 = L.circleMarker(
+                [42.445366, -82.943715],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c2b4b187dc4845f2e5cedf6f8bfe8655 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5ac4bba3520e13ca55ed3f64e1d9624 = $(`<div id="html_c5ac4bba3520e13ca55ed3f64e1d9624" style="width: 100.0%; height: 100.0%;">Chandler Park Academy (2011)</div>`)[0];
+                popup_c2b4b187dc4845f2e5cedf6f8bfe8655.setContent(html_c5ac4bba3520e13ca55ed3f64e1d9624);
+            
+        
+
+        circle_marker_c14df18ce63e830c685a0bcf76329066.bindPopup(popup_c2b4b187dc4845f2e5cedf6f8bfe8655)
+        ;
+
+        
+    
+    
+            var circle_marker_1494727aea238143ab42d2532ff93196 = L.circleMarker(
+                [35.034044, -78.762384],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f004971db60ba2aa062cff6c46fe92ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5e19b14c20fbbd8792d3c6a71bde5188 = $(`<div id="html_5e19b14c20fbbd8792d3c6a71bde5188" style="width: 100.0%; height: 100.0%;">Cape Fear High School (2011)</div>`)[0];
+                popup_f004971db60ba2aa062cff6c46fe92ff.setContent(html_5e19b14c20fbbd8792d3c6a71bde5188);
+            
+        
+
+        circle_marker_1494727aea238143ab42d2532ff93196.bindPopup(popup_f004971db60ba2aa062cff6c46fe92ff)
+        ;
+
+        
+    
+    
+            var circle_marker_b02906b05b8380ba14b7c64bfb91ae6c = L.circleMarker(
+                [26.38677, -98.08764],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ca2569eaefdb20ae0d61d04d296fdf66 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bbb2b1f3c85298dcf38e8467eeca3284 = $(`<div id="html_bbb2b1f3c85298dcf38e8467eeca3284" style="width: 100.0%; height: 100.0%;">Harwell Middle School (2011)</div>`)[0];
+                popup_ca2569eaefdb20ae0d61d04d296fdf66.setContent(html_bbb2b1f3c85298dcf38e8467eeca3284);
+            
+        
+
+        circle_marker_b02906b05b8380ba14b7c64bfb91ae6c.bindPopup(popup_ca2569eaefdb20ae0d61d04d296fdf66)
+        ;
+
+        
+    
+    
+            var circle_marker_c15bc38f2070d4dcab4f48263b27d26a = L.circleMarker(
+                [29.868788, -95.26259],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e86b117739c3ddc579aa224ec4de6c75 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bad285d31916108e20e67e456c6272bc = $(`<div id="html_bad285d31916108e20e67e456c6272bc" style="width: 100.0%; height: 100.0%;">North Forest High School (2012)</div>`)[0];
+                popup_e86b117739c3ddc579aa224ec4de6c75.setContent(html_bad285d31916108e20e67e456c6272bc);
+            
+        
+
+        circle_marker_c15bc38f2070d4dcab4f48263b27d26a.bindPopup(popup_e86b117739c3ddc579aa224ec4de6c75)
+        ;
+
+        
+    
+    
+            var circle_marker_8212a3b5d2692707c608b5d29c2da923 = L.circleMarker(
+                [47.593761, -122.63622],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_9cd7d7ff9474520f4a5c1f0e4b00dda5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3545cf791a52897198c4dd2fef672493 = $(`<div id="html_3545cf791a52897198c4dd2fef672493" style="width: 100.0%; height: 100.0%;">Armin Jahr Elementary (2012)</div>`)[0];
+                popup_9cd7d7ff9474520f4a5c1f0e4b00dda5.setContent(html_3545cf791a52897198c4dd2fef672493);
+            
+        
+
+        circle_marker_8212a3b5d2692707c608b5d29c2da923.bindPopup(popup_9cd7d7ff9474520f4a5c1f0e4b00dda5)
+        ;
+
+        
+    
+    
+            var circle_marker_ed2036a36fb68ef4309c742f2644cb7f = L.circleMarker(
+                [41.591297, -81.199958],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f909c77789466b654d7a477ba0325727 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eefe9055b3909e01567509837d3b92c7 = $(`<div id="html_eefe9055b3909e01567509837d3b92c7" style="width: 100.0%; height: 100.0%;">Chardon High School (2012)</div>`)[0];
+                popup_f909c77789466b654d7a477ba0325727.setContent(html_eefe9055b3909e01567509837d3b92c7);
+            
+        
+
+        circle_marker_ed2036a36fb68ef4309c742f2644cb7f.bindPopup(popup_f909c77789466b654d7a477ba0325727)
+        ;
+
+        
+    
+    
+            var circle_marker_30de7f45925203a9b3d2659109c7d522 = L.circleMarker(
+                [30.3101978, -81.624244],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_9777524b11d3d7f98ac7cc3f7749b354 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c03efdaf34aa368654a54f0d918bca55 = $(`<div id="html_c03efdaf34aa368654a54f0d918bca55" style="width: 100.0%; height: 100.0%;">Episcopal School of Jacksonville (2012)</div>`)[0];
+                popup_9777524b11d3d7f98ac7cc3f7749b354.setContent(html_c03efdaf34aa368654a54f0d918bca55);
+            
+        
+
+        circle_marker_30de7f45925203a9b3d2659109c7d522.bindPopup(popup_9777524b11d3d7f98ac7cc3f7749b354)
+        ;
+
+        
+    
+    
+            var circle_marker_d854b61b8b0d9dd5c9b3825ae3507a69 = L.circleMarker(
+                [35.879122, -79.068506],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_a7c3facc94bb377e6923cca5dbada9e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e93a366569ac66944d76dcaec1c02585 = $(`<div id="html_e93a366569ac66944d76dcaec1c02585" style="width: 100.0%; height: 100.0%;">Mary Scroggs Elementary School (2012)</div>`)[0];
+                popup_a7c3facc94bb377e6923cca5dbada9e0.setContent(html_e93a366569ac66944d76dcaec1c02585);
+            
+        
+
+        circle_marker_d854b61b8b0d9dd5c9b3825ae3507a69.bindPopup(popup_a7c3facc94bb377e6923cca5dbada9e0)
+        ;
+
+        
+    
+    
+            var circle_marker_5c8ab5ea99c1bbbcba797674649d434a = L.circleMarker(
+                [39.39186, -76.466091],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_7af02afae836012387f0f217821415b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b6070980e12ace0563fd5ad623a67a7 = $(`<div id="html_7b6070980e12ace0563fd5ad623a67a7" style="width: 100.0%; height: 100.0%;">Perry Hall High School (2012)</div>`)[0];
+                popup_7af02afae836012387f0f217821415b2.setContent(html_7b6070980e12ace0563fd5ad623a67a7);
+            
+        
+
+        circle_marker_5c8ab5ea99c1bbbcba797674649d434a.bindPopup(popup_7af02afae836012387f0f217821415b2)
+        ;
+
+        
+    
+    
+            var circle_marker_b788aea3f18e8787c11107d6a8c3ad57 = L.circleMarker(
+                [41.41978, -73.277751],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4f369152c4afe08421fa8427527cc7bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad6ab07893a0982827e6ebb1443fc16b = $(`<div id="html_ad6ab07893a0982827e6ebb1443fc16b" style="width: 100.0%; height: 100.0%;">Sandy Hook Elementary (2012)</div>`)[0];
+                popup_4f369152c4afe08421fa8427527cc7bc.setContent(html_ad6ab07893a0982827e6ebb1443fc16b);
+            
+        
+
+        circle_marker_b788aea3f18e8787c11107d6a8c3ad57.bindPopup(popup_4f369152c4afe08421fa8427527cc7bc)
+        ;
+
+        
+    
+    
+            var circle_marker_771f0af492f13e6c5e5897a6cf034f65 = L.circleMarker(
+                [35.146256, -119.460383],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_0a0ef30304319e003b0f42cfd7d46154 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8cf652107f1909157d3f2a597afe90b = $(`<div id="html_e8cf652107f1909157d3f2a597afe90b" style="width: 100.0%; height: 100.0%;">Taft High School (2013)</div>`)[0];
+                popup_0a0ef30304319e003b0f42cfd7d46154.setContent(html_e8cf652107f1909157d3f2a597afe90b);
+            
+        
+
+        circle_marker_771f0af492f13e6c5e5897a6cf034f65.bindPopup(popup_0a0ef30304319e003b0f42cfd7d46154)
+        ;
+
+        
+    
+    
+            var circle_marker_23cf23ff17ab8577053c0ddb15fc1c88 = L.circleMarker(
+                [33.708772, -84.387442],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_14d4b04a34ec372473770d829e8eefef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e93445e8f1d81c95f158ea1a1a8123b0 = $(`<div id="html_e93445e8f1d81c95f158ea1a1a8123b0" style="width: 100.0%; height: 100.0%;">Price Middle School (2013)</div>`)[0];
+                popup_14d4b04a34ec372473770d829e8eefef.setContent(html_e93445e8f1d81c95f158ea1a1a8123b0);
+            
+        
+
+        circle_marker_23cf23ff17ab8577053c0ddb15fc1c88.bindPopup(popup_14d4b04a34ec372473770d829e8eefef)
+        ;
+
+        
+    
+    
+            var circle_marker_93e04567417cb9c013d73f4409a133ff = L.circleMarker(
+                [37.702038, -122.116352],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_38a8a80f684c72874aa748bb75dce98c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d316255081ecc8314fbaa0f07606a31 = $(`<div id="html_6d316255081ecc8314fbaa0f07606a31" style="width: 100.0%; height: 100.0%;">Hillside Elementary School (2013)</div>`)[0];
+                popup_38a8a80f684c72874aa748bb75dce98c.setContent(html_6d316255081ecc8314fbaa0f07606a31);
+            
+        
+
+        circle_marker_93e04567417cb9c013d73f4409a133ff.bindPopup(popup_38a8a80f684c72874aa748bb75dce98c)
+        ;
+
+        
+    
+    
+            var circle_marker_461478f075d6b04b9c6ed0dbdbb1bc85 = L.circleMarker(
+                [25.5369, -80.453001],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_1335895ccf5259303730cd5feabd185d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84736ff099cad13f6be7e87c7c3cc646 = $(`<div id="html_84736ff099cad13f6be7e87c7c3cc646" style="width: 100.0%; height: 100.0%;">Redland Middle School (2013)</div>`)[0];
+                popup_1335895ccf5259303730cd5feabd185d.setContent(html_84736ff099cad13f6be7e87c7c3cc646);
+            
+        
+
+        circle_marker_461478f075d6b04b9c6ed0dbdbb1bc85.bindPopup(popup_1335895ccf5259303730cd5feabd185d)
+        ;
+
+        
+    
+    
+            var circle_marker_79907bfb9801f4713903dfa90799591c = L.circleMarker(
+                [26.70861, -80.059801],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_a91ed3051595f340314e72945558cb12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c1be818cafa53801701bbb8ac8c39b79 = $(`<div id="html_c1be818cafa53801701bbb8ac8c39b79" style="width: 100.0%; height: 100.0%;">Alexander W. Dreyfoos School of the Arts (2013)</div>`)[0];
+                popup_a91ed3051595f340314e72945558cb12.setContent(html_c1be818cafa53801701bbb8ac8c39b79);
+            
+        
+
+        circle_marker_79907bfb9801f4713903dfa90799591c.bindPopup(popup_a91ed3051595f340314e72945558cb12)
+        ;
+
+        
+    
+    
+            var circle_marker_62cee590ce486e6498bd3b9d17b4c23b = L.circleMarker(
+                [34.4429, -89.9247],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b5340367337054a3b242479d710189ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_28c5786f3626210515d6addac5456147 = $(`<div id="html_28c5786f3626210515d6addac5456147" style="width: 100.0%; height: 100.0%;">North Panola High (2013)</div>`)[0];
+                popup_b5340367337054a3b242479d710189ce.setContent(html_28c5786f3626210515d6addac5456147);
+            
+        
+
+        circle_marker_62cee590ce486e6498bd3b9d17b4c23b.bindPopup(popup_b5340367337054a3b242479d710189ce)
+        ;
+
+        
+    
+    
+            var circle_marker_6c4f0761afae8c53528efddad240c3af = L.circleMarker(
+                [28.5756506, -81.477878],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_31f39ac7d1883af0b95d07475e27ca32 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9932d6c5b9e43a3b5703abdbbe519106 = $(`<div id="html_9932d6c5b9e43a3b5703abdbbe519106" style="width: 100.0%; height: 100.0%;">Agape Christian Academy (2013)</div>`)[0];
+                popup_31f39ac7d1883af0b95d07475e27ca32.setContent(html_9932d6c5b9e43a3b5703abdbbe519106);
+            
+        
+
+        circle_marker_6c4f0761afae8c53528efddad240c3af.bindPopup(popup_31f39ac7d1883af0b95d07475e27ca32)
+        ;
+
+        
+    
+    
+            var circle_marker_90efec61b09a58c37bc1fdaf017b0992 = L.circleMarker(
+                [39.5517, -119.7694],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_56a8130e6f17bc4e52aac8d493a4fe98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a5b4d02d0366fc204c1ed001c2d5aff = $(`<div id="html_9a5b4d02d0366fc204c1ed001c2d5aff" style="width: 100.0%; height: 100.0%;">Sparks Middle School (2013)</div>`)[0];
+                popup_56a8130e6f17bc4e52aac8d493a4fe98.setContent(html_9a5b4d02d0366fc204c1ed001c2d5aff);
+            
+        
+
+        circle_marker_90efec61b09a58c37bc1fdaf017b0992.bindPopup(popup_56a8130e6f17bc4e52aac8d493a4fe98)
+        ;
+
+        
+    
+    
+            var circle_marker_ea9c93d054da66704f50f676aeb4f12b = L.circleMarker(
+                [33.7736, -84.1246],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_74f3185d48e1ca8ff4f07f5e8e1041e2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_440ffbb92335b332cef48b99d8bed551 = $(`<div id="html_440ffbb92335b332cef48b99d8bed551" style="width: 100.0%; height: 100.0%;">Stephenson High School (2013)</div>`)[0];
+                popup_74f3185d48e1ca8ff4f07f5e8e1041e2.setContent(html_440ffbb92335b332cef48b99d8bed551);
+            
+        
+
+        circle_marker_ea9c93d054da66704f50f676aeb4f12b.bindPopup(popup_74f3185d48e1ca8ff4f07f5e8e1041e2)
+        ;
+
+        
+    
+    
+            var circle_marker_e7fc5576b5ba0cd261c2c98861618b3a = L.circleMarker(
+                [28.5428, -81.5673],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c57576955e9972b9e10202a7cd6ad3d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14f7a160c80a7eb36548d57f6f8ab0f8 = $(`<div id="html_14f7a160c80a7eb36548d57f6f8ab0f8" style="width: 100.0%; height: 100.0%;">West Orange High School (2013)</div>`)[0];
+                popup_c57576955e9972b9e10202a7cd6ad3d0.setContent(html_14f7a160c80a7eb36548d57f6f8ab0f8);
+            
+        
+
+        circle_marker_e7fc5576b5ba0cd261c2c98861618b3a.bindPopup(popup_c57576955e9972b9e10202a7cd6ad3d0)
+        ;
+
+        
+    
+    
+            var circle_marker_4bfbde88a862c8107bed218d192425ca = L.circleMarker(
+                [39.5817, -104.9628],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_6ae30e3bc7a0e9c1480bbf5fa1f9226d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97ccb0047497ed2bc39ff95d529e2c20 = $(`<div id="html_97ccb0047497ed2bc39ff95d529e2c20" style="width: 100.0%; height: 100.0%;">Arapahoe High School (2013)</div>`)[0];
+                popup_6ae30e3bc7a0e9c1480bbf5fa1f9226d.setContent(html_97ccb0047497ed2bc39ff95d529e2c20);
+            
+        
+
+        circle_marker_4bfbde88a862c8107bed218d192425ca.bindPopup(popup_6ae30e3bc7a0e9c1480bbf5fa1f9226d)
+        ;
+
+        
+    
+    
+            var circle_marker_74819e0408ad35f3912799496fbbecc9 = L.circleMarker(
+                [36.7199, -119.8058],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_235263598868bf2a9f2a45e6a2d4db88 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c5f4b19ab5d989159e4c533348f78db6 = $(`<div id="html_c5f4b19ab5d989159e4c533348f78db6" style="width: 100.0%; height: 100.0%;">Edison High School (2013)</div>`)[0];
+                popup_235263598868bf2a9f2a45e6a2d4db88.setContent(html_c5f4b19ab5d989159e4c533348f78db6);
+            
+        
+
+        circle_marker_74819e0408ad35f3912799496fbbecc9.bindPopup(popup_235263598868bf2a9f2a45e6a2d4db88)
+        ;
+
+        
+    
+    
+            var circle_marker_96b19fe9741164db1636934a733a9016 = L.circleMarker(
+                [35.675, -88.7593],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_37a4259125530ae34912680949659e31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad8dabfe757352748afd32dbb315681a = $(`<div id="html_ad8dabfe757352748afd32dbb315681a" style="width: 100.0%; height: 100.0%;">Liberty Technology Magnet High School (2014)</div>`)[0];
+                popup_37a4259125530ae34912680949659e31.setContent(html_ad8dabfe757352748afd32dbb315681a);
+            
+        
+
+        circle_marker_96b19fe9741164db1636934a733a9016.bindPopup(popup_37a4259125530ae34912680949659e31)
+        ;
+
+        
+    
+    
+            var circle_marker_1cc32b86dba25836d03135c74d4f9847 = L.circleMarker(
+                [33.4736, -104.5115],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_10932dba928c64d66854fb7378f64115 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f92d61f0b20b1e975c18b9daa5c8ce69 = $(`<div id="html_f92d61f0b20b1e975c18b9daa5c8ce69" style="width: 100.0%; height: 100.0%;">Berrendo Middle School (2014)</div>`)[0];
+                popup_10932dba928c64d66854fb7378f64115.setContent(html_f92d61f0b20b1e975c18b9daa5c8ce69);
+            
+        
+
+        circle_marker_1cc32b86dba25836d03135c74d4f9847.bindPopup(popup_10932dba928c64d66854fb7378f64115)
+        ;
+
+        
+    
+    
+            var circle_marker_42b0496690e45cc01a4dac7577ea669d = L.circleMarker(
+                [40.0331, -75.1446],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ced601a4760075fd5d8ca7ab2f93529f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b3e96b8fcff578815ec89f3e1763f70 = $(`<div id="html_5b3e96b8fcff578815ec89f3e1763f70" style="width: 100.0%; height: 100.0%;">Valley Charter High School (2014)</div>`)[0];
+                popup_ced601a4760075fd5d8ca7ab2f93529f.setContent(html_5b3e96b8fcff578815ec89f3e1763f70);
+            
+        
+
+        circle_marker_42b0496690e45cc01a4dac7577ea669d.bindPopup(popup_ced601a4760075fd5d8ca7ab2f93529f)
+        ;
+
+        
+    
+    
+            var circle_marker_e82e6b0f4a6e495d40f1b7ba279011ea = L.circleMarker(
+                [41.6177, -93.6223],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e1e57076c657b9e82a13be0145d67663 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6516ad0cbe471217a200ea873d515055 = $(`<div id="html_6516ad0cbe471217a200ea873d515055" style="width: 100.0%; height: 100.0%;">North High School (2014)</div>`)[0];
+                popup_e1e57076c657b9e82a13be0145d67663.setContent(html_6516ad0cbe471217a200ea873d515055);
+            
+        
+
+        circle_marker_e82e6b0f4a6e495d40f1b7ba279011ea.bindPopup(popup_e1e57076c657b9e82a13be0145d67663)
+        ;
+
+        
+    
+    
+            var circle_marker_47acfdde2550daf7de2f39d3a235ca7f = L.circleMarker(
+                [35.6648, -80.4849],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e6244d16d8063c2db0568e1ba85ac08d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c30992058ddd08582f97b496b8c9ae22 = $(`<div id="html_c30992058ddd08582f97b496b8c9ae22" style="width: 100.0%; height: 100.0%;">Salisbury High School (2014)</div>`)[0];
+                popup_e6244d16d8063c2db0568e1ba85ac08d.setContent(html_c30992058ddd08582f97b496b8c9ae22);
+            
+        
+
+        circle_marker_47acfdde2550daf7de2f39d3a235ca7f.bindPopup(popup_e6244d16d8063c2db0568e1ba85ac08d)
+        ;
+
+        
+    
+    
+            var circle_marker_3187f28f80a8b7fc08a7417327fca864 = L.circleMarker(
+                [39.094, -94.5688],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ee2e18e6d827aa80b6ec16973fee72b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a863573bb4115825a0b1b365b22539d6 = $(`<div id="html_a863573bb4115825a0b1b365b22539d6" style="width: 100.0%; height: 100.0%;">Raytown Success Academy (2014)</div>`)[0];
+                popup_ee2e18e6d827aa80b6ec16973fee72b8.setContent(html_a863573bb4115825a0b1b365b22539d6);
+            
+        
+
+        circle_marker_3187f28f80a8b7fc08a7417327fca864.bindPopup(popup_ee2e18e6d827aa80b6ec16973fee72b8)
+        ;
+
+        
+    
+    
+            var circle_marker_11b011c73496c877b9d08f073bfbd9f7 = L.circleMarker(
+                [32.4157, -91.1992],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_7349accfd9283600770409ac903c3046 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_638421b4fa7dfe2d1e437df10210ec12 = $(`<div id="html_638421b4fa7dfe2d1e437df10210ec12" style="width: 100.0%; height: 100.0%;">Madison Parish High School (2014)</div>`)[0];
+                popup_7349accfd9283600770409ac903c3046.setContent(html_638421b4fa7dfe2d1e437df10210ec12);
+            
+        
+
+        circle_marker_11b011c73496c877b9d08f073bfbd9f7.bindPopup(popup_7349accfd9283600770409ac903c3046)
+        ;
+
+        
+    
+    
+            var circle_marker_72b2cf10a3f831aa0e4f8926f761d624 = L.circleMarker(
+                [42.4092, -82.9296],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4c94d928009f9f185062f2dd47d08545 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cf06e020a18e093a8c4c436add1eab9 = $(`<div id="html_1cf06e020a18e093a8c4c436add1eab9" style="width: 100.0%; height: 100.0%;">East English Village Preparatory Academy (2014)</div>`)[0];
+                popup_4c94d928009f9f185062f2dd47d08545.setContent(html_1cf06e020a18e093a8c4c436add1eab9);
+            
+        
+
+        circle_marker_72b2cf10a3f831aa0e4f8926f761d624.bindPopup(popup_4c94d928009f9f185062f2dd47d08545)
+        ;
+
+        
+    
+    
+            var circle_marker_c1c86a98d04b25d6479a7acf0edf2834 = L.circleMarker(
+                [41.5306881, -87.42937],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c5b9cb34c1e227debc72d0af128ace41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03f9277b8a7f00526302fcfe36217ae6 = $(`<div id="html_03f9277b8a7f00526302fcfe36217ae6" style="width: 100.0%; height: 100.0%;">St. Mary Catholic School (2014)</div>`)[0];
+                popup_c5b9cb34c1e227debc72d0af128ace41.setContent(html_03f9277b8a7f00526302fcfe36217ae6);
+            
+        
+
+        circle_marker_c1c86a98d04b25d6479a7acf0edf2834.bindPopup(popup_c5b9cb34c1e227debc72d0af128ace41)
+        ;
+
+        
+    
+    
+            var circle_marker_810c2c5901b159d9f5c7e07d7f2f8296 = L.circleMarker(
+                [41.77, -87.6366],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4763b619f4e72e0de39f43c588442007 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34f5169ea2e88f9027221ffdc057c514 = $(`<div id="html_34f5169ea2e88f9027221ffdc057c514" style="width: 100.0%; height: 100.0%;">Paul Robeson High School (2014)</div>`)[0];
+                popup_4763b619f4e72e0de39f43c588442007.setContent(html_34f5169ea2e88f9027221ffdc057c514);
+            
+        
+
+        circle_marker_810c2c5901b159d9f5c7e07d7f2f8296.bindPopup(popup_4763b619f4e72e0de39f43c588442007)
+        ;
+
+        
+    
+    
+            var circle_marker_e7c494ec84b97debae8f0bdb4e0a896a = L.circleMarker(
+                [47.9207, -122.237],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c9310e564e3f46b4ef018657394cc3b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b66179312dd25a0d99201d04b930d047 = $(`<div id="html_b66179312dd25a0d99201d04b930d047" style="width: 100.0%; height: 100.0%;">Horizon Elementary School (2014)</div>`)[0];
+                popup_c9310e564e3f46b4ef018657394cc3b2.setContent(html_b66179312dd25a0d99201d04b930d047);
+            
+        
+
+        circle_marker_e7c494ec84b97debae8f0bdb4e0a896a.bindPopup(popup_c9310e564e3f46b4ef018657394cc3b2)
+        ;
+
+        
+    
+    
+            var circle_marker_bd45a0dd719012e9a16645aaf33a89a5 = L.circleMarker(
+                [43.0663, -87.9493],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f066b354ca4ea6957de6ff757db0c9f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dee800c0f5d01e8680414d9cc5898c01 = $(`<div id="html_dee800c0f5d01e8680414d9cc5898c01" style="width: 100.0%; height: 100.0%;">Clarke Street Elementary School (2014)</div>`)[0];
+                popup_f066b354ca4ea6957de6ff757db0c9f0.setContent(html_dee800c0f5d01e8680414d9cc5898c01);
+            
+        
+
+        circle_marker_bd45a0dd719012e9a16645aaf33a89a5.bindPopup(popup_f066b354ca4ea6957de6ff757db0c9f0)
+        ;
+
+        
+    
+    
+            var circle_marker_bf952ff2f21881263daea2bf3fb71ac0 = L.circleMarker(
+                [45.5285, -122.4026],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_409e060d5073081eb479a068595c03b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cc92a98f06292662c69e08de6de85dfd = $(`<div id="html_cc92a98f06292662c69e08de6de85dfd" style="width: 100.0%; height: 100.0%;">Reynolds High School (2014)</div>`)[0];
+                popup_409e060d5073081eb479a068595c03b5.setContent(html_cc92a98f06292662c69e08de6de85dfd);
+            
+        
+
+        circle_marker_bf952ff2f21881263daea2bf3fb71ac0.bindPopup(popup_409e060d5073081eb479a068595c03b5)
+        ;
+
+        
+    
+    
+            var circle_marker_5fac02d08505999466cf60759c462a40 = L.circleMarker(
+                [37.0444, -89.4719],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d406cd3d5a7be608a1b9a22c56aa8792 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_716628f70680646a31ef7f4bdba231ea = $(`<div id="html_716628f70680646a31ef7f4bdba231ea" style="width: 100.0%; height: 100.0%;">Kelly High School (2014)</div>`)[0];
+                popup_d406cd3d5a7be608a1b9a22c56aa8792.setContent(html_716628f70680646a31ef7f4bdba231ea);
+            
+        
+
+        circle_marker_5fac02d08505999466cf60759c462a40.bindPopup(popup_d406cd3d5a7be608a1b9a22c56aa8792)
+        ;
+
+        
+    
+    
+            var circle_marker_776bf3c657da2696724db7c7aac17751 = L.circleMarker(
+                [25.84814, -80.243461],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e5cd813bfd9465b77942c333a574e8d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2df27106dc23bf936be1d91a60112634 = $(`<div id="html_2df27106dc23bf936be1d91a60112634" style="width: 100.0%; height: 100.0%;">Stellar Leadership Academy (2014)</div>`)[0];
+                popup_e5cd813bfd9465b77942c333a574e8d9.setContent(html_2df27106dc23bf936be1d91a60112634);
+            
+        
+
+        circle_marker_776bf3c657da2696724db7c7aac17751.bindPopup(popup_e5cd813bfd9465b77942c333a574e8d9)
+        ;
+
+        
+    
+    
+            var circle_marker_993ce090f779cd8d3465945936bbe952 = L.circleMarker(
+                [38.156605, -85.592357],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_fb96f1587651e2f92a9020bf05c25f9f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7624a9057215584913faa1bd18dd830 = $(`<div id="html_f7624a9057215584913faa1bd18dd830" style="width: 100.0%; height: 100.0%;">Fern Creek High School (2014)</div>`)[0];
+                popup_fb96f1587651e2f92a9020bf05c25f9f.setContent(html_f7624a9057215584913faa1bd18dd830);
+            
+        
+
+        circle_marker_993ce090f779cd8d3465945936bbe952.bindPopup(popup_fb96f1587651e2f92a9020bf05c25f9f)
+        ;
+
+        
+    
+    
+            var circle_marker_087624ac943d885ac2add34882b2c04a = L.circleMarker(
+                [35.371268, -80.193152],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d7a998dc4d1d43f91d38c670906265aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_816d9faad07de6d5841f3387a34d0e9f = $(`<div id="html_816d9faad07de6d5841f3387a34d0e9f" style="width: 100.0%; height: 100.0%;">Albemarle High School (2014)</div>`)[0];
+                popup_d7a998dc4d1d43f91d38c670906265aa.setContent(html_816d9faad07de6d5841f3387a34d0e9f);
+            
+        
+
+        circle_marker_087624ac943d885ac2add34882b2c04a.bindPopup(popup_d7a998dc4d1d43f91d38c670906265aa)
+        ;
+
+        
+    
+    
+            var circle_marker_be12a7b2fcad48e4af78aa5cf68b8221 = L.circleMarker(
+                [33.623799, -84.635695],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e310ca8d2d146817e33312f0084adde9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a29b66081a1b5c3df885e7920aec120 = $(`<div id="html_7a29b66081a1b5c3df885e7920aec120" style="width: 100.0%; height: 100.0%;">Langston Hughes High School (2014)</div>`)[0];
+                popup_e310ca8d2d146817e33312f0084adde9.setContent(html_7a29b66081a1b5c3df885e7920aec120);
+            
+        
+
+        circle_marker_be12a7b2fcad48e4af78aa5cf68b8221.bindPopup(popup_e310ca8d2d146817e33312f0084adde9)
+        ;
+
+        
+    
+    
+            var circle_marker_3728d226cd467710bc0136546aec8b05 = L.circleMarker(
+                [48.09582, -122.154021],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c3b1d39641328a88daae5782091209f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_42a9d5b1a5a394cad8a011e761208626 = $(`<div id="html_42a9d5b1a5a394cad8a011e761208626" style="width: 100.0%; height: 100.0%;">Marysville-Pilchuck High School (2014)</div>`)[0];
+                popup_c3b1d39641328a88daae5782091209f1.setContent(html_42a9d5b1a5a394cad8a011e761208626);
+            
+        
+
+        circle_marker_3728d226cd467710bc0136546aec8b05.bindPopup(popup_c3b1d39641328a88daae5782091209f1)
+        ;
+
+        
+    
+    
+            var circle_marker_1c2348dd8dba264f7be89cf2e9b6bd57 = L.circleMarker(
+                [25.94237, -80.257121],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_71031351353936450ba4108f1cecb385 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c79a18ab81eb95b5543db0ad595d58a4 = $(`<div id="html_c79a18ab81eb95b5543db0ad595d58a4" style="width: 100.0%; height: 100.0%;">Miami Carol City High School (2014)</div>`)[0];
+                popup_71031351353936450ba4108f1cecb385.setContent(html_c79a18ab81eb95b5543db0ad595d58a4);
+            
+        
+
+        circle_marker_1c2348dd8dba264f7be89cf2e9b6bd57.bindPopup(popup_71031351353936450ba4108f1cecb385)
+        ;
+
+        
+    
+    
+            var circle_marker_aa315d869243bde1141e780eb6f7d107 = L.circleMarker(
+                [35.295853, -77.575265],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_407b2a1e623dd61651a742d61db52480 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdbec185981447c7d02fae2febe55e88 = $(`<div id="html_fdbec185981447c7d02fae2febe55e88" style="width: 100.0%; height: 100.0%;">Kinston High School (2015)</div>`)[0];
+                popup_407b2a1e623dd61651a742d61db52480.setContent(html_fdbec185981447c7d02fae2febe55e88);
+            
+        
+
+        circle_marker_aa315d869243bde1141e780eb6f7d107.bindPopup(popup_407b2a1e623dd61651a742d61db52480)
+        ;
+
+        
+    
+    
+            var circle_marker_37bafd803a00b8edbf7bcdea381542e4 = L.circleMarker(
+                [43.0343762, -88.017855],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_9780dfe88391d27d198c7f5a82d2533e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35f2fe6ebc7b04a34bf27139fa8a7eed = $(`<div id="html_35f2fe6ebc7b04a34bf27139fa8a7eed" style="width: 100.0%; height: 100.0%;">Wisconsin Lutheran High School (2015)</div>`)[0];
+                popup_9780dfe88391d27d198c7f5a82d2533e.setContent(html_35f2fe6ebc7b04a34bf27139fa8a7eed);
+            
+        
+
+        circle_marker_37bafd803a00b8edbf7bcdea381542e4.bindPopup(popup_9780dfe88391d27d198c7f5a82d2533e)
+        ;
+
+        
+    
+    
+            var circle_marker_9f0561a15cf2105f58e41655881971f8 = L.circleMarker(
+                [30.66984, -88.073954],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_711d007dedee7f128c5f957940270115 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c455e7f94db2459469b427ab9411a8c = $(`<div id="html_1c455e7f94db2459469b427ab9411a8c" style="width: 100.0%; height: 100.0%;">Williamson High School (2015)</div>`)[0];
+                popup_711d007dedee7f128c5f957940270115.setContent(html_1c455e7f94db2459469b427ab9411a8c);
+            
+        
+
+        circle_marker_9f0561a15cf2105f58e41655881971f8.bindPopup(popup_711d007dedee7f128c5f957940270115)
+        ;
+
+        
+    
+    
+            var circle_marker_31ceac158424f2ca9c867028fe12f3ab = L.circleMarker(
+                [29.216463, -82.136578],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_6323ffbff2155f03a48920a68189da67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d941990bd19401a6713d292eed219e0 = $(`<div id="html_9d941990bd19401a6713d292eed219e0" style="width: 100.0%; height: 100.0%;">Vanguard High School (2015)</div>`)[0];
+                popup_6323ffbff2155f03a48920a68189da67.setContent(html_9d941990bd19401a6713d292eed219e0);
+            
+        
+
+        circle_marker_31ceac158424f2ca9c867028fe12f3ab.bindPopup(popup_6323ffbff2155f03a48920a68189da67)
+        ;
+
+        
+    
+    
+            var circle_marker_36002b5978b4861572e96d50c3be8d8c = L.circleMarker(
+                [41.236217, -95.979673],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ad72af36683ebd2e3fe38758fafb861e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1777f91d88cc109d300087547281613 = $(`<div id="html_e1777f91d88cc109d300087547281613" style="width: 100.0%; height: 100.0%;">Norris Middle School (2015)</div>`)[0];
+                popup_ad72af36683ebd2e3fe38758fafb861e.setContent(html_e1777f91d88cc109d300087547281613);
+            
+        
+
+        circle_marker_36002b5978b4861572e96d50c3be8d8c.bindPopup(popup_ad72af36683ebd2e3fe38758fafb861e)
+        ;
+
+        
+    
+    
+            var circle_marker_85001274f1ed043c693e9134bf9f54d9 = L.circleMarker(
+                [39.416659, -77.426081],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b742151deca9e21fa82f9becf2ad5b01 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d54c634321eb6e963c879928892eacb8 = $(`<div id="html_d54c634321eb6e963c879928892eacb8" style="width: 100.0%; height: 100.0%;">Frederick High School (2015)</div>`)[0];
+                popup_b742151deca9e21fa82f9becf2ad5b01.setContent(html_d54c634321eb6e963c879928892eacb8);
+            
+        
+
+        circle_marker_85001274f1ed043c693e9134bf9f54d9.bindPopup(popup_b742151deca9e21fa82f9becf2ad5b01)
+        ;
+
+        
+    
+    
+            var circle_marker_7bc47acb37be2846d04637e3d0499bd7 = L.circleMarker(
+                [37.292219, -120.492768],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_67f826982766711a417bffa257a6e125 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ab4e0e7086eb1721e9600030304069d = $(`<div id="html_5ab4e0e7086eb1721e9600030304069d" style="width: 100.0%; height: 100.0%;">Tenaya Middle School (2015)</div>`)[0];
+                popup_67f826982766711a417bffa257a6e125.setContent(html_5ab4e0e7086eb1721e9600030304069d);
+            
+        
+
+        circle_marker_7bc47acb37be2846d04637e3d0499bd7.bindPopup(popup_67f826982766711a417bffa257a6e125)
+        ;
+
+        
+    
+    
+            var circle_marker_d575a81a19a74eaf3510e76e7c5ea47c = L.circleMarker(
+                [29.509676, -98.306675],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_96809fb4c9d62d3863526b86781f635c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a048e28ce590f25c86e711bdf85e43ec = $(`<div id="html_a048e28ce590f25c86e711bdf85e43ec" style="width: 100.0%; height: 100.0%;">Judson High School (2015)</div>`)[0];
+                popup_96809fb4c9d62d3863526b86781f635c.setContent(html_a048e28ce590f25c86e711bdf85e43ec);
+            
+        
+
+        circle_marker_d575a81a19a74eaf3510e76e7c5ea47c.bindPopup(popup_96809fb4c9d62d3863526b86781f635c)
+        ;
+
+        
+    
+    
+            var circle_marker_89e383dc8d67ac0b03bd5ba5fb87aceb = L.circleMarker(
+                [29.486244, -98.317584],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_8be3879bb33098f8d93397b83d684787 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bdff4eb6efc89ed13a21ccd9b51f860d = $(`<div id="html_bdff4eb6efc89ed13a21ccd9b51f860d" style="width: 100.0%; height: 100.0%;">Elolf Elementary School (2015)</div>`)[0];
+                popup_8be3879bb33098f8d93397b83d684787.setContent(html_bdff4eb6efc89ed13a21ccd9b51f860d);
+            
+        
+
+        circle_marker_89e383dc8d67ac0b03bd5ba5fb87aceb.bindPopup(popup_8be3879bb33098f8d93397b83d684787)
+        ;
+
+        
+    
+    
+            var circle_marker_d63b76cd6139f090a45ba13973e4db92 = L.circleMarker(
+                [33.46025, -81.937661],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f6fa672b0761dcc3027470f01f150560 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_daaa3be4b56241782c90a6d1129d11aa = $(`<div id="html_daaa3be4b56241782c90a6d1129d11aa" style="width: 100.0%; height: 100.0%;">W.S. Hornsby K-8 School (2015)</div>`)[0];
+                popup_f6fa672b0761dcc3027470f01f150560.setContent(html_daaa3be4b56241782c90a6d1129d11aa);
+            
+        
+
+        circle_marker_d63b76cd6139f090a45ba13973e4db92.bindPopup(popup_f6fa672b0761dcc3027470f01f150560)
+        ;
+
+        
+    
+    
+            var circle_marker_7c128f8e8e0145032071e9ecf7322f50 = L.circleMarker(
+                [39.460917, -76.612039],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_512e52aaef94e94f4b5fb95cfe4a4a3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da9d71045bc950002f08977012b83999 = $(`<div id="html_da9d71045bc950002f08977012b83999" style="width: 100.0%; height: 100.0%;">Dulaney High School (2015)</div>`)[0];
+                popup_512e52aaef94e94f4b5fb95cfe4a4a3b.setContent(html_da9d71045bc950002f08977012b83999);
+            
+        
+
+        circle_marker_7c128f8e8e0145032071e9ecf7322f50.bindPopup(popup_512e52aaef94e94f4b5fb95cfe4a4a3b)
+        ;
+
+        
+    
+    
+            var circle_marker_b78c8a5bd5c620ae1bfb0c5df9da263a = L.circleMarker(
+                [30.251159, -92.002677],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c02d37f3e2bfd4d8715b4220e01724cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bac83e722172a9deddb8e48626a9e0c8 = $(`<div id="html_bac83e722172a9deddb8e48626a9e0c8" style="width: 100.0%; height: 100.0%;">Northside High School (2015)</div>`)[0];
+                popup_c02d37f3e2bfd4d8715b4220e01724cc.setContent(html_bac83e722172a9deddb8e48626a9e0c8);
+            
+        
+
+        circle_marker_b78c8a5bd5c620ae1bfb0c5df9da263a.bindPopup(popup_c02d37f3e2bfd4d8715b4220e01724cc)
+        ;
+
+        
+    
+    
+            var circle_marker_e79d733423f74f2b4caa73d839344e27 = L.circleMarker(
+                [35.92732, -80.95894],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_962965d67442b8f01cb4d976c42d254a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35cc41c36605d4a334a35c86ff0fcac8 = $(`<div id="html_35cc41c36605d4a334a35c86ff0fcac8" style="width: 100.0%; height: 100.0%;">Central Elementary School (2015)</div>`)[0];
+                popup_962965d67442b8f01cb4d976c42d254a.setContent(html_35cc41c36605d4a334a35c86ff0fcac8);
+            
+        
+
+        circle_marker_e79d733423f74f2b4caa73d839344e27.bindPopup(popup_962965d67442b8f01cb4d976c42d254a)
+        ;
+
+        
+    
+    
+            var circle_marker_d968f352a8be11fbe0859c70b4b5cf31 = L.circleMarker(
+                [43.43212, -96.69975],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_09f255b1ffd1de0f57df50b1b7fa6900 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_401a7515a4f7f39b7d0ac21ee6afa7c6 = $(`<div id="html_401a7515a4f7f39b7d0ac21ee6afa7c6" style="width: 100.0%; height: 100.0%;">Harrisburg High School (2015)</div>`)[0];
+                popup_09f255b1ffd1de0f57df50b1b7fa6900.setContent(html_401a7515a4f7f39b7d0ac21ee6afa7c6);
+            
+        
+
+        circle_marker_d968f352a8be11fbe0859c70b4b5cf31.bindPopup(popup_09f255b1ffd1de0f57df50b1b7fa6900)
+        ;
+
+        
+    
+    
+            var circle_marker_65eca3a5d35ecb1dcc46db34eda2d10e = L.circleMarker(
+                [41.76607, -87.69065],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_101cbc98656691882c1b4d81b57b80ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17c5524f9492357f25a4e42f52d260cb = $(`<div id="html_17c5524f9492357f25a4e42f52d260cb" style="width: 100.0%; height: 100.0%;">Excel Southwest High School (2015)</div>`)[0];
+                popup_101cbc98656691882c1b4d81b57b80ff.setContent(html_17c5524f9492357f25a4e42f52d260cb);
+            
+        
+
+        circle_marker_65eca3a5d35ecb1dcc46db34eda2d10e.bindPopup(popup_101cbc98656691882c1b4d81b57b80ff)
+        ;
+
+        
+    
+    
+            var circle_marker_3929f0bc9605eb524691fda2767c374f = L.circleMarker(
+                [35.754102, -91.498672],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_369caec6ddc07a7d164396c2124ee55e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c620a635e0628907329ee4b970254dd8 = $(`<div id="html_c620a635e0628907329ee4b970254dd8" style="width: 100.0%; height: 100.0%;">Sulphur Rock STEM Magnet elementary school (2015)</div>`)[0];
+                popup_369caec6ddc07a7d164396c2124ee55e.setContent(html_c620a635e0628907329ee4b970254dd8);
+            
+        
+
+        circle_marker_3929f0bc9605eb524691fda2767c374f.bindPopup(popup_369caec6ddc07a7d164396c2124ee55e)
+        ;
+
+        
+    
+    
+            var circle_marker_4e9c2e09d473d8b4d99828a6f772accb = L.circleMarker(
+                [33.651403, -92.779558],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_34fc9badc41b8d22014693e3625608ff = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4461db94e789371d59602cba07c92195 = $(`<div id="html_4461db94e789371d59602cba07c92195" style="width: 100.0%; height: 100.0%;">Harmony Grove High School (2016)</div>`)[0];
+                popup_34fc9badc41b8d22014693e3625608ff.setContent(html_4461db94e789371d59602cba07c92195);
+            
+        
+
+        circle_marker_4e9c2e09d473d8b4d99828a6f772accb.bindPopup(popup_34fc9badc41b8d22014693e3625608ff)
+        ;
+
+        
+    
+    
+            var circle_marker_5f1a8884b931f20be64cb74284f015a4 = L.circleMarker(
+                [39.85598, -86.039537],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e230d18816435042f6fd74bc184d2ed1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4f312f84c2cca6b8e4e833439e84156 = $(`<div id="html_a4f312f84c2cca6b8e4e833439e84156" style="width: 100.0%; height: 100.0%;">Lawrence Central High School (2016)</div>`)[0];
+                popup_e230d18816435042f6fd74bc184d2ed1.setContent(html_a4f312f84c2cca6b8e4e833439e84156);
+            
+        
+
+        circle_marker_5f1a8884b931f20be64cb74284f015a4.bindPopup(popup_e230d18816435042f6fd74bc184d2ed1)
+        ;
+
+        
+    
+    
+            var circle_marker_4745b0f775556bc0401f97bb6883d63d = L.circleMarker(
+                [36.276643, -86.819019],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c4af6d064f510766bba1c9119861b807 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a37f47c27b15f6dc61fa9d459e296683 = $(`<div id="html_a37f47c27b15f6dc61fa9d459e296683" style="width: 100.0%; height: 100.0%;">Whites Creek High School (2016)</div>`)[0];
+                popup_c4af6d064f510766bba1c9119861b807.setContent(html_a37f47c27b15f6dc61fa9d459e296683);
+            
+        
+
+        circle_marker_4745b0f775556bc0401f97bb6883d63d.bindPopup(popup_c4af6d064f510766bba1c9119861b807)
+        ;
+
+        
+    
+    
+            var circle_marker_cc03eb9bc3b36e4b481c30ac9bfedefd = L.circleMarker(
+                [43.207974, -86.245874],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_0e1374eb2e5298a0b97752accc1f57f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_337988a3687e5b4bc4b1773f79f96280 = $(`<div id="html_337988a3687e5b4bc4b1773f79f96280" style="width: 100.0%; height: 100.0%;">Muskegon Heights High School (2016)</div>`)[0];
+                popup_0e1374eb2e5298a0b97752accc1f57f4.setContent(html_337988a3687e5b4bc4b1773f79f96280);
+            
+        
+
+        circle_marker_cc03eb9bc3b36e4b481c30ac9bfedefd.bindPopup(popup_0e1374eb2e5298a0b97752accc1f57f4)
+        ;
+
+        
+    
+    
+            var circle_marker_332e1c06379847a068026551096b7c0d = L.circleMarker(
+                [33.53216, -112.221045],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_04c4a49c5ae162c017fe9e14c8b09150 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4cace31db036f44422ff102e8ace3d29 = $(`<div id="html_4cace31db036f44422ff102e8ace3d29" style="width: 100.0%; height: 100.0%;">Independence High School (2016)</div>`)[0];
+                popup_04c4a49c5ae162c017fe9e14c8b09150.setContent(html_4cace31db036f44422ff102e8ace3d29);
+            
+        
+
+        circle_marker_332e1c06379847a068026551096b7c0d.bindPopup(popup_04c4a49c5ae162c017fe9e14c8b09150)
+        ;
+
+        
+    
+    
+            var circle_marker_2d78a21b6152702ae7530eacbb063e8f = L.circleMarker(
+                [44.270615, -93.278556],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_5c01863d708d7612c8051f8b665e77c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a038113cec38eb284824ffece48b865e = $(`<div id="html_a038113cec38eb284824ffece48b865e" style="width: 100.0%; height: 100.0%;">Faribault Middle School (2016)</div>`)[0];
+                popup_5c01863d708d7612c8051f8b665e77c6.setContent(html_a038113cec38eb284824ffece48b865e);
+            
+        
+
+        circle_marker_2d78a21b6152702ae7530eacbb063e8f.bindPopup(popup_5c01863d708d7612c8051f8b665e77c6)
+        ;
+
+        
+    
+    
+            var circle_marker_c0498c417900e1e067808cce24d94490 = L.circleMarker(
+                [39.533851, -84.443334],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f2b1939071b22f09f3b1deaaeede7562 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ff9f28dec0dc5d96af4810704bac24c = $(`<div id="html_5ff9f28dec0dc5d96af4810704bac24c" style="width: 100.0%; height: 100.0%;">Madison Jr/Sr High School (2016)</div>`)[0];
+                popup_f2b1939071b22f09f3b1deaaeede7562.setContent(html_5ff9f28dec0dc5d96af4810704bac24c);
+            
+        
+
+        circle_marker_c0498c417900e1e067808cce24d94490.bindPopup(popup_f2b1939071b22f09f3b1deaaeede7562)
+        ;
+
+        
+    
+    
+            var circle_marker_528da1a7d13b4446c47c9b9f65331e37 = L.circleMarker(
+                [33.612911, -86.681986],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_fcee7ecee5aa1fd01d5729f3646c57e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e32cc4ab9d0b555426d44d5fa3faa6a9 = $(`<div id="html_e32cc4ab9d0b555426d44d5fa3faa6a9" style="width: 100.0%; height: 100.0%;">Huffman High School (2016)</div>`)[0];
+                popup_fcee7ecee5aa1fd01d5729f3646c57e9.setContent(html_e32cc4ab9d0b555426d44d5fa3faa6a9);
+            
+        
+
+        circle_marker_528da1a7d13b4446c47c9b9f65331e37.bindPopup(popup_fcee7ecee5aa1fd01d5729f3646c57e9)
+        ;
+
+        
+    
+    
+            var circle_marker_0b07f4d18865707e79c6ed918dea0bb7 = L.circleMarker(
+                [38.289379, -104.57715],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_97e8bdc21dabe0c7cf2845c472ddcdc0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d8456be259dfd2db25ab9a83fae65930 = $(`<div id="html_d8456be259dfd2db25ab9a83fae65930" style="width: 100.0%; height: 100.0%;">East High School (2016)</div>`)[0];
+                popup_97e8bdc21dabe0c7cf2845c472ddcdc0.setContent(html_d8456be259dfd2db25ab9a83fae65930);
+            
+        
+
+        circle_marker_0b07f4d18865707e79c6ed918dea0bb7.bindPopup(popup_97e8bdc21dabe0c7cf2845c472ddcdc0)
+        ;
+
+        
+    
+    
+            var circle_marker_09b43513ec128bd4727db0cb3f4d3146 = L.circleMarker(
+                [39.042517, -76.943553],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_3970fa727d0adf00932cb7204374d3d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b2ba39aa863ba54172958af90e406f1 = $(`<div id="html_5b2ba39aa863ba54172958af90e406f1" style="width: 100.0%; height: 100.0%;">High Point High School (2016)</div>`)[0];
+                popup_3970fa727d0adf00932cb7204374d3d5.setContent(html_5b2ba39aa863ba54172958af90e406f1);
+            
+        
+
+        circle_marker_09b43513ec128bd4727db0cb3f4d3146.bindPopup(popup_3970fa727d0adf00932cb7204374d3d5)
+        ;
+
+        
+    
+    
+            var circle_marker_d81521bf3a8942f25a2e029ebbb5139c = L.circleMarker(
+                [34.796705, -82.396129],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4d497450b3a52b2246bcf1616d8f5190 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c12ee890d00cff3ce6e8364f32ca9666 = $(`<div id="html_c12ee890d00cff3ce6e8364f32ca9666" style="width: 100.0%; height: 100.0%;">Southside High School (2016)</div>`)[0];
+                popup_4d497450b3a52b2246bcf1616d8f5190.setContent(html_c12ee890d00cff3ce6e8364f32ca9666);
+            
+        
+
+        circle_marker_d81521bf3a8942f25a2e029ebbb5139c.bindPopup(popup_4d497450b3a52b2246bcf1616d8f5190)
+        ;
+
+        
+    
+    
+            var circle_marker_f249a39ef0fef6ff11a57fcbb6f075bf = L.circleMarker(
+                [37.696642, -96.969605],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_3d7c782d4ff2b9b2334719a0412d801e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9586b0c93c8f907014dfa671f2d9adeb = $(`<div id="html_9586b0c93c8f907014dfa671f2d9adeb" style="width: 100.0%; height: 100.0%;">Augusta High School (2016)</div>`)[0];
+                popup_3d7c782d4ff2b9b2334719a0412d801e.setContent(html_9586b0c93c8f907014dfa671f2d9adeb);
+            
+        
+
+        circle_marker_f249a39ef0fef6ff11a57fcbb6f075bf.bindPopup(popup_3d7c782d4ff2b9b2334719a0412d801e)
+        ;
+
+        
+    
+    
+            var circle_marker_58946cb42d8c9805b291c4dfb4dcf918 = L.circleMarker(
+                [42.48272, -83.210071],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d6a9ed39dddcb0b249c8bb892d5ed7e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_83e185a9c8853b14163dfae5f17daebe = $(`<div id="html_83e185a9c8853b14163dfae5f17daebe" style="width: 100.0%; height: 100.0%;">Thompson K-8 International Academy (2016)</div>`)[0];
+                popup_d6a9ed39dddcb0b249c8bb892d5ed7e1.setContent(html_83e185a9c8853b14163dfae5f17daebe);
+            
+        
+
+        circle_marker_58946cb42d8c9805b291c4dfb4dcf918.bindPopup(popup_d6a9ed39dddcb0b249c8bb892d5ed7e1)
+        ;
+
+        
+    
+    
+            var circle_marker_f0d99a00fa7e4e94ac4155a170290d8d = L.circleMarker(
+                [45.554372, -94.16553],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d571f786f151f55e1df26d4e1fd38f52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfa8ee38c2276e2b1164c91372654182 = $(`<div id="html_dfa8ee38c2276e2b1164c91372654182" style="width: 100.0%; height: 100.0%;">Technical High School (2016)</div>`)[0];
+                popup_d571f786f151f55e1df26d4e1fd38f52.setContent(html_dfa8ee38c2276e2b1164c91372654182);
+            
+        
+
+        circle_marker_f0d99a00fa7e4e94ac4155a170290d8d.bindPopup(popup_d571f786f151f55e1df26d4e1fd38f52)
+        ;
+
+        
+    
+    
+            var circle_marker_558c7e94f6e3bb1200ff78375cba5d7c = L.circleMarker(
+                [36.334295, -119.654333],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d0584ec14dc771aac72fff8971c34c8b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ec2dc76939417649d6bda161ec733d71 = $(`<div id="html_ec2dc76939417649d6bda161ec733d71" style="width: 100.0%; height: 100.0%;">Woodrow Wilson Junior High School (2016)</div>`)[0];
+                popup_d0584ec14dc771aac72fff8971c34c8b.setContent(html_ec2dc76939417649d6bda161ec733d71);
+            
+        
+
+        circle_marker_558c7e94f6e3bb1200ff78375cba5d7c.bindPopup(popup_d0584ec14dc771aac72fff8971c34c8b)
+        ;
+
+        
+    
+    
+            var circle_marker_bf10f53fef5d27cad5d0d16da8bdfc5c = L.circleMarker(
+                [41.434663, -82.712893],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_02a288a2f112862c949b8edc354b149b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfe22db0dc5a203c733358a2c519e2c2 = $(`<div id="html_dfe22db0dc5a203c733358a2c519e2c2" style="width: 100.0%; height: 100.0%;">Sandusky High School (2016)</div>`)[0];
+                popup_02a288a2f112862c949b8edc354b149b.setContent(html_dfe22db0dc5a203c733358a2c519e2c2);
+            
+        
+
+        circle_marker_bf10f53fef5d27cad5d0d16da8bdfc5c.bindPopup(popup_02a288a2f112862c949b8edc354b149b)
+        ;
+
+        
+    
+    
+            var circle_marker_1c4c922a0ad70e25c35720a6e466c833 = L.circleMarker(
+                [34.078992, -117.652782],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f9f302cfa0c7297aa37ba6a539f2a3d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_922543f341463a0dd462f45f716cb9fd = $(`<div id="html_922543f341463a0dd462f45f716cb9fd" style="width: 100.0%; height: 100.0%;">Chaffey High School (2016)</div>`)[0];
+                popup_f9f302cfa0c7297aa37ba6a539f2a3d9.setContent(html_922543f341463a0dd462f45f716cb9fd);
+            
+        
+
+        circle_marker_1c4c922a0ad70e25c35720a6e466c833.bindPopup(popup_f9f302cfa0c7297aa37ba6a539f2a3d9)
+        ;
+
+        
+    
+    
+            var circle_marker_ad984d7f1e8748fd201c876602f613ee = L.circleMarker(
+                [36.95865, -92.658542],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_22169aab3ad2bee7ad843daa0715b608 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad2a50341cc11131c969e0fdcd2eb8b9 = $(`<div id="html_ad2a50341cc11131c969e0fdcd2eb8b9" style="width: 100.0%; height: 100.0%;">Ava High School (2016)</div>`)[0];
+                popup_22169aab3ad2bee7ad843daa0715b608.setContent(html_ad2a50341cc11131c969e0fdcd2eb8b9);
+            
+        
+
+        circle_marker_ad984d7f1e8748fd201c876602f613ee.bindPopup(popup_22169aab3ad2bee7ad843daa0715b608)
+        ;
+
+        
+    
+    
+            var circle_marker_5c58518033ec3e62baef78b9cf8a5507 = L.circleMarker(
+                [39.936638, -83.099323],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_891906944cc3af5bed7bde8877ee377b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4aa1bf19d84f70e0123a1a10fde717c = $(`<div id="html_b4aa1bf19d84f70e0123a1a10fde717c" style="width: 100.0%; height: 100.0%;">Wedgewood Middle School (2016)</div>`)[0];
+                popup_891906944cc3af5bed7bde8877ee377b.setContent(html_b4aa1bf19d84f70e0123a1a10fde717c);
+            
+        
+
+        circle_marker_5c58518033ec3e62baef78b9cf8a5507.bindPopup(popup_891906944cc3af5bed7bde8877ee377b)
+        ;
+
+        
+    
+    
+            var circle_marker_52e676af507be1e5f5e36e9b82748fff = L.circleMarker(
+                [36.225223, -95.974188],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_9bc0cf1169fcd4c14852481324dd94fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52fb4a536e1842137d617d705a0dfc1e = $(`<div id="html_52fb4a536e1842137d617d705a0dfc1e" style="width: 100.0%; height: 100.0%;">McLain High School (2016)</div>`)[0];
+                popup_9bc0cf1169fcd4c14852481324dd94fb.setContent(html_52fb4a536e1842137d617d705a0dfc1e);
+            
+        
+
+        circle_marker_52e676af507be1e5f5e36e9b82748fff.bindPopup(popup_9bc0cf1169fcd4c14852481324dd94fb)
+        ;
+
+        
+    
+    
+            var circle_marker_a303f6cbe564c408a8f4bd757e50a067 = L.circleMarker(
+                [30.371983, -103.665798],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_60ad1f4aeb4733a23bdbda99ecf4fcf0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f3ebed8790bcb95a8ebcb6710b207f3a = $(`<div id="html_f3ebed8790bcb95a8ebcb6710b207f3a" style="width: 100.0%; height: 100.0%;">Alpine High School (2016)</div>`)[0];
+                popup_60ad1f4aeb4733a23bdbda99ecf4fcf0.setContent(html_f3ebed8790bcb95a8ebcb6710b207f3a);
+            
+        
+
+        circle_marker_a303f6cbe564c408a8f4bd757e50a067.bindPopup(popup_60ad1f4aeb4733a23bdbda99ecf4fcf0)
+        ;
+
+        
+    
+    
+            var circle_marker_9d6b576803622e5ba7011e7417e2b276 = L.circleMarker(
+                [40.649954, -112.004332],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ee2d15bf0e0440ab847b5d9a39a57920 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0844b1d87c5331555fcf17068392cd5f = $(`<div id="html_0844b1d87c5331555fcf17068392cd5f" style="width: 100.0%; height: 100.0%;">Kearns High School (2016)</div>`)[0];
+                popup_ee2d15bf0e0440ab847b5d9a39a57920.setContent(html_0844b1d87c5331555fcf17068392cd5f);
+            
+        
+
+        circle_marker_9d6b576803622e5ba7011e7417e2b276.bindPopup(popup_ee2d15bf0e0440ab847b5d9a39a57920)
+        ;
+
+        
+    
+    
+            var circle_marker_8ef7cf566d7c7e9f63bfbac4774432f4 = L.circleMarker(
+                [42.240483, -84.412684],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_62c2024a74c8e63574f41d6e64c77e4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b8532f1ad0aad4b88025f1ef3e5c281 = $(`<div id="html_6b8532f1ad0aad4b88025f1ef3e5c281" style="width: 100.0%; height: 100.0%;">T.A. Wilson Academy (2016)</div>`)[0];
+                popup_62c2024a74c8e63574f41d6e64c77e4b.setContent(html_6b8532f1ad0aad4b88025f1ef3e5c281);
+            
+        
+
+        circle_marker_8ef7cf566d7c7e9f63bfbac4774432f4.bindPopup(popup_62c2024a74c8e63574f41d6e64c77e4b)
+        ;
+
+        
+    
+    
+            var circle_marker_bb2f239dc21381d2822fd4be2429cb71 = L.circleMarker(
+                [39.121525, -84.572063],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_00e772409d8a441142df49d9876b9d40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_439472a8dd6007e9b979707a85363fee = $(`<div id="html_439472a8dd6007e9b979707a85363fee" style="width: 100.0%; height: 100.0%;">Elder High School (2016)</div>`)[0];
+                popup_00e772409d8a441142df49d9876b9d40.setContent(html_439472a8dd6007e9b979707a85363fee);
+            
+        
+
+        circle_marker_bb2f239dc21381d2822fd4be2429cb71.bindPopup(popup_00e772409d8a441142df49d9876b9d40)
+        ;
+
+        
+    
+    
+            var circle_marker_6d370730f2039e2077d5522b40fc494b = L.circleMarker(
+                [34.563258, -82.903356],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_15b86c4fc405029531d3cd430fcf1510 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a7b8e8cea75624f0db498e7e431ca2a = $(`<div id="html_7a7b8e8cea75624f0db498e7e431ca2a" style="width: 100.0%; height: 100.0%;">Townville Elementary (2016)</div>`)[0];
+                popup_15b86c4fc405029531d3cd430fcf1510.setContent(html_7a7b8e8cea75624f0db498e7e431ca2a);
+            
+        
+
+        circle_marker_6d370730f2039e2077d5522b40fc494b.bindPopup(popup_15b86c4fc405029531d3cd430fcf1510)
+        ;
+
+        
+    
+    
+            var circle_marker_aa5340c3ef57986ea1b2c8d43cb04eef = L.circleMarker(
+                [30.743233, -88.080692],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ad3ae558ba9365d69c5e25f741a52a60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_895a29c60299504a1d5c19f354994d38 = $(`<div id="html_895a29c60299504a1d5c19f354994d38" style="width: 100.0%; height: 100.0%;">Vigor High School (2016)</div>`)[0];
+                popup_ad3ae558ba9365d69c5e25f741a52a60.setContent(html_895a29c60299504a1d5c19f354994d38);
+            
+        
+
+        circle_marker_aa5340c3ef57986ea1b2c8d43cb04eef.bindPopup(popup_ad3ae558ba9365d69c5e25f741a52a60)
+        ;
+
+        
+    
+    
+            var circle_marker_1f115a5361d8485a77ba2ebaaaf34faf = L.circleMarker(
+                [40.00914, -82.973741],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_922b2308ab2c1339baa15267c9b0a79a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_acf3d50741bc89230cea03b131b5013a = $(`<div id="html_acf3d50741bc89230cea03b131b5013a" style="width: 100.0%; height: 100.0%;">Linden-McKinley STEM Academy (2016)</div>`)[0];
+                popup_922b2308ab2c1339baa15267c9b0a79a.setContent(html_acf3d50741bc89230cea03b131b5013a);
+            
+        
+
+        circle_marker_1f115a5361d8485a77ba2ebaaaf34faf.bindPopup(popup_922b2308ab2c1339baa15267c9b0a79a)
+        ;
+
+        
+    
+    
+            var circle_marker_22fbb71c256e1cc96a85f858122f95e8 = L.circleMarker(
+                [33.733869, -84.50383],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c179c0b774ab4697d3bc7fc1ddccae55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_358b28e49b5f153f5c7569b8bb38ffdd = $(`<div id="html_358b28e49b5f153f5c7569b8bb38ffdd" style="width: 100.0%; height: 100.0%;">Benjamin E. Mays High School (2016)</div>`)[0];
+                popup_c179c0b774ab4697d3bc7fc1ddccae55.setContent(html_358b28e49b5f153f5c7569b8bb38ffdd);
+            
+        
+
+        circle_marker_22fbb71c256e1cc96a85f858122f95e8.bindPopup(popup_c179c0b774ab4697d3bc7fc1ddccae55)
+        ;
+
+        
+    
+    
+            var circle_marker_923a1595f9eb2855db302cbd7d20e285 = L.circleMarker(
+                [37.719558, -122.425241],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_dfa1eec694934656b300d508bd23ef31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f9ecec2d2688df6ba6a4ff51df6056f = $(`<div id="html_8f9ecec2d2688df6ba6a4ff51df6056f" style="width: 100.0%; height: 100.0%;">June Jordan School for Equity (2016)</div>`)[0];
+                popup_dfa1eec694934656b300d508bd23ef31.setContent(html_8f9ecec2d2688df6ba6a4ff51df6056f);
+            
+        
+
+        circle_marker_923a1595f9eb2855db302cbd7d20e285.bindPopup(popup_dfa1eec694934656b300d508bd23ef31)
+        ;
+
+        
+    
+    
+            var circle_marker_3e0ba658f7c92d19e0b8f5e1f7d12adf = L.circleMarker(
+                [40.831004, -73.902119],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ad1f3d7643342814a4e152d65896353d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f5fd52d332d5db85b9bb82bc1c1a1bb7 = $(`<div id="html_f5fd52d332d5db85b9bb82bc1c1a1bb7" style="width: 100.0%; height: 100.0%;">Mott Hall Charter School (2016)</div>`)[0];
+                popup_ad1f3d7643342814a4e152d65896353d.setContent(html_f5fd52d332d5db85b9bb82bc1c1a1bb7);
+            
+        
+
+        circle_marker_3e0ba658f7c92d19e0b8f5e1f7d12adf.bindPopup(popup_ad1f3d7643342814a4e152d65896353d)
+        ;
+
+        
+    
+    
+            var circle_marker_51a3f97eec775f34ca8473429ae12590 = L.circleMarker(
+                [40.60715, -111.873061],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d90045787017f78f6e24d7241094d6d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_322d7bda8a875f66a8afc72b5c34eb66 = $(`<div id="html_322d7bda8a875f66a8afc72b5c34eb66" style="width: 100.0%; height: 100.0%;">Union Middle School (2016)</div>`)[0];
+                popup_d90045787017f78f6e24d7241094d6d7.setContent(html_322d7bda8a875f66a8afc72b5c34eb66);
+            
+        
+
+        circle_marker_51a3f97eec775f34ca8473429ae12590.bindPopup(popup_d90045787017f78f6e24d7241094d6d7)
+        ;
+
+        
+    
+    
+            var circle_marker_40e172d0c319a7fa6cc91b324071b460 = L.circleMarker(
+                [29.674479, -95.549249],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_3b4494092d967bb1858045730563e283 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67c55da3595d28abaab4a0ffda9d0030 = $(`<div id="html_67c55da3595d28abaab4a0ffda9d0030" style="width: 100.0%; height: 100.0%;">Houston Can Academy (2016)</div>`)[0];
+                popup_3b4494092d967bb1858045730563e283.setContent(html_67c55da3595d28abaab4a0ffda9d0030);
+            
+        
+
+        circle_marker_40e172d0c319a7fa6cc91b324071b460.bindPopup(popup_3b4494092d967bb1858045730563e283)
+        ;
+
+        
+    
+    
+            var circle_marker_ea9ab4c44b6c56f4e735a0d20a3890e5 = L.circleMarker(
+                [32.06271, -81.056241],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b5277229802c71a475659bf51a42ee42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a513846f1a090010fe76373bad2105b6 = $(`<div id="html_a513846f1a090010fe76373bad2105b6" style="width: 100.0%; height: 100.0%;">Savannah High School (2016)</div>`)[0];
+                popup_b5277229802c71a475659bf51a42ee42.setContent(html_a513846f1a090010fe76373bad2105b6);
+            
+        
+
+        circle_marker_ea9ab4c44b6c56f4e735a0d20a3890e5.bindPopup(popup_b5277229802c71a475659bf51a42ee42)
+        ;
+
+        
+    
+    
+            var circle_marker_5a7ca3bca3ecda50daac07b6556146dc = L.circleMarker(
+                [38.552048, -90.30145],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_bb0e009e14f544aae1576c218863e563 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aac429761ad960392aa14105fb4dd1cb = $(`<div id="html_aac429761ad960392aa14105fb4dd1cb" style="width: 100.0%; height: 100.0%;">Bayless High School (2016)</div>`)[0];
+                popup_bb0e009e14f544aae1576c218863e563.setContent(html_aac429761ad960392aa14105fb4dd1cb);
+            
+        
+
+        circle_marker_5a7ca3bca3ecda50daac07b6556146dc.bindPopup(popup_bb0e009e14f544aae1576c218863e563)
+        ;
+
+        
+    
+    
+            var circle_marker_1b443b4635254b18419dd60a4112693b = L.circleMarker(
+                [40.215565, -83.754234],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_1971042a512c0bbb1d6d4f387513ba3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_763291f078ba19c7ed2c92f18927efee = $(`<div id="html_763291f078ba19c7ed2c92f18927efee" style="width: 100.0%; height: 100.0%;">West Liberty-Salem High School (2017)</div>`)[0];
+                popup_1971042a512c0bbb1d6d4f387513ba3d.setContent(html_763291f078ba19c7ed2c92f18927efee);
+            
+        
+
+        circle_marker_1b443b4635254b18419dd60a4112693b.bindPopup(popup_1971042a512c0bbb1d6d4f387513ba3d)
+        ;
+
+        
+    
+    
+            var circle_marker_374ee502d8adce83235f7050d8accb37 = L.circleMarker(
+                [42.26986, -83.162521],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_130acaa0065c533acf3ee17b27095765 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76521430c08afa43abb4f7e0f778f4b8 = $(`<div id="html_76521430c08afa43abb4f7e0f778f4b8" style="width: 100.0%; height: 100.0%;">Mark Twain Elementary School (2017)</div>`)[0];
+                popup_130acaa0065c533acf3ee17b27095765.setContent(html_76521430c08afa43abb4f7e0f778f4b8);
+            
+        
+
+        circle_marker_374ee502d8adce83235f7050d8accb37.bindPopup(popup_130acaa0065c533acf3ee17b27095765)
+        ;
+
+        
+    
+    
+            var circle_marker_df0ba82e3e5f7677544528f272951876 = L.circleMarker(
+                [41.69644, -88.210347],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_eef6cb8d75c3cf556ce2b8017b816fc7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9c40ebda1e7cebc6634720695beb684f = $(`<div id="html_9c40ebda1e7cebc6634720695beb684f" style="width: 100.0%; height: 100.0%;">Scullen Middle School (2017)</div>`)[0];
+                popup_eef6cb8d75c3cf556ce2b8017b816fc7.setContent(html_9c40ebda1e7cebc6634720695beb684f);
+            
+        
+
+        circle_marker_df0ba82e3e5f7677544528f272951876.bindPopup(popup_eef6cb8d75c3cf556ce2b8017b816fc7)
+        ;
+
+        
+    
+    
+            var circle_marker_48b5a80b1eda17bbf2cae9ba4a0b6871 = L.circleMarker(
+                [33.521766, -81.71303],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f32efeba3e5fdb5d12d663442c3d54dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3fe850acad03946f623edd709e10ebd = $(`<div id="html_b3fe850acad03946f623edd709e10ebd" style="width: 100.0%; height: 100.0%;">South Aiken High School (2017)</div>`)[0];
+                popup_f32efeba3e5fdb5d12d663442c3d54dd.setContent(html_b3fe850acad03946f623edd709e10ebd);
+            
+        
+
+        circle_marker_48b5a80b1eda17bbf2cae9ba4a0b6871.bindPopup(popup_f32efeba3e5fdb5d12d663442c3d54dd)
+        ;
+
+        
+    
+    
+            var circle_marker_948eac5fcb7d2cbf634cab054fc0f7de = L.circleMarker(
+                [30.628471, -88.08544],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_8f8ee5d6e6686097ef01031e62d03955 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6a463d5e6b64fa152de55af46cf26f00 = $(`<div id="html_6a463d5e6b64fa152de55af46cf26f00" style="width: 100.0%; height: 100.0%;">Palmer Pillans Middle School (2017)</div>`)[0];
+                popup_8f8ee5d6e6686097ef01031e62d03955.setContent(html_6a463d5e6b64fa152de55af46cf26f00);
+            
+        
+
+        circle_marker_948eac5fcb7d2cbf634cab054fc0f7de.bindPopup(popup_8f8ee5d6e6686097ef01031e62d03955)
+        ;
+
+        
+    
+    
+            var circle_marker_aa5ad0e9611a63fe7df3ba145b8cb22d = L.circleMarker(
+                [32.377915, -86.271513],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_43ced8ae091738cd88627eca78f7b35d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_88256c497966b471588068940790fa4e = $(`<div id="html_88256c497966b471588068940790fa4e" style="width: 100.0%; height: 100.0%;">Lee High School (2017)</div>`)[0];
+                popup_43ced8ae091738cd88627eca78f7b35d.setContent(html_88256c497966b471588068940790fa4e);
+            
+        
+
+        circle_marker_aa5ad0e9611a63fe7df3ba145b8cb22d.bindPopup(popup_43ced8ae091738cd88627eca78f7b35d)
+        ;
+
+        
+    
+    
+            var circle_marker_b1640cd53a9ef97dd4d114b44ff31a97 = L.circleMarker(
+                [36.209676, -121.133205],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_7ddf6cde9741f3999f5ef28258007849 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4f735ef3e8fc58ce83bed834d175dae = $(`<div id="html_e4f735ef3e8fc58ce83bed834d175dae" style="width: 100.0%; height: 100.0%;">King City High School (2017)</div>`)[0];
+                popup_7ddf6cde9741f3999f5ef28258007849.setContent(html_e4f735ef3e8fc58ce83bed834d175dae);
+            
+        
+
+        circle_marker_b1640cd53a9ef97dd4d114b44ff31a97.bindPopup(popup_7ddf6cde9741f3999f5ef28258007849)
+        ;
+
+        
+    
+    
+            var circle_marker_a64850ef8fa1e1b2250a29896aa5d01a = L.circleMarker(
+                [40.48121, -79.813136],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_deb36669d873e64b5261aa4e91765fe6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_02c70c0fa6a738b368ba863a07b22649 = $(`<div id="html_02c70c0fa6a738b368ba863a07b22649" style="width: 100.0%; height: 100.0%;">Linton Middle School (2017)</div>`)[0];
+                popup_deb36669d873e64b5261aa4e91765fe6.setContent(html_02c70c0fa6a738b368ba863a07b22649);
+            
+        
+
+        circle_marker_a64850ef8fa1e1b2250a29896aa5d01a.bindPopup(popup_deb36669d873e64b5261aa4e91765fe6)
+        ;
+
+        
+    
+    
+            var circle_marker_0781641c3899d40f0070dc0cca7bea2e = L.circleMarker(
+                [34.179349, -117.301345],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_8bf0cdb03f6916b9659ffe44ac1edde7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9cdc0105d17c24c3aeff0fc51cdd64d5 = $(`<div id="html_9cdc0105d17c24c3aeff0fc51cdd64d5" style="width: 100.0%; height: 100.0%;">North Park Elementary School (2017)</div>`)[0];
+                popup_8bf0cdb03f6916b9659ffe44ac1edde7.setContent(html_9cdc0105d17c24c3aeff0fc51cdd64d5);
+            
+        
+
+        circle_marker_0781641c3899d40f0070dc0cca7bea2e.bindPopup(popup_8bf0cdb03f6916b9659ffe44ac1edde7)
+        ;
+
+        
+    
+    
+            var circle_marker_140147fed1bcd67312cdb539e43b1564 = L.circleMarker(
+                [36.187999, -95.970804],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_81a4846e87c0490392d49bff3ae62915 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da0c731a845c367c9f73e2bdb94518b0 = $(`<div id="html_da0c731a845c367c9f73e2bdb94518b0" style="width: 100.0%; height: 100.0%;">Booker T. Washington High School (2017)</div>`)[0];
+                popup_81a4846e87c0490392d49bff3ae62915.setContent(html_da0c731a845c367c9f73e2bdb94518b0);
+            
+        
+
+        circle_marker_140147fed1bcd67312cdb539e43b1564.bindPopup(popup_81a4846e87c0490392d49bff3ae62915)
+        ;
+
+        
+    
+    
+            var circle_marker_231d88584476119fdc8b6218345984bc = L.circleMarker(
+                [30.29956, -93.202819],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_38d3b0be43ecfea6ab1bf262744eaa4e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7ac6dd821c086311fee0a024eb5fd8b1 = $(`<div id="html_7ac6dd821c086311fee0a024eb5fd8b1" style="width: 100.0%; height: 100.0%;">Moss Bluff Elementary (2017)</div>`)[0];
+                popup_38d3b0be43ecfea6ab1bf262744eaa4e.setContent(html_7ac6dd821c086311fee0a024eb5fd8b1);
+            
+        
+
+        circle_marker_231d88584476119fdc8b6218345984bc.bindPopup(popup_38d3b0be43ecfea6ab1bf262744eaa4e)
+        ;
+
+        
+    
+    
+            var circle_marker_0dfee2ca4b5c494ddbda09389c7c07b9 = L.circleMarker(
+                [36.225223, -95.974188],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b86a0916ed70897d6734546919c899f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6f68d9157c3f77d90d3072e46e8ece9 = $(`<div id="html_f6f68d9157c3f77d90d3072e46e8ece9" style="width: 100.0%; height: 100.0%;">McLain High School (2017)</div>`)[0];
+                popup_b86a0916ed70897d6734546919c899f8.setContent(html_f6f68d9157c3f77d90d3072e46e8ece9);
+            
+        
+
+        circle_marker_0dfee2ca4b5c494ddbda09389c7c07b9.bindPopup(popup_b86a0916ed70897d6734546919c899f8)
+        ;
+
+        
+    
+    
+            var circle_marker_355f573abbb7191375dda041e083438e = L.circleMarker(
+                [41.727731, -87.574964],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f6ff33c1ea2025092ee59c00a6093d82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1258f1d76bfbc938759affc6ba32883 = $(`<div id="html_d1258f1d76bfbc938759affc6ba32883" style="width: 100.0%; height: 100.0%;">Warren Elementary School (2017)</div>`)[0];
+                popup_f6ff33c1ea2025092ee59c00a6093d82.setContent(html_d1258f1d76bfbc938759affc6ba32883);
+            
+        
+
+        circle_marker_355f573abbb7191375dda041e083438e.bindPopup(popup_f6ff33c1ea2025092ee59c00a6093d82)
+        ;
+
+        
+    
+    
+            var circle_marker_189a43043cc4a2ce576cc17bc3b72ea1 = L.circleMarker(
+                [34.77634, -92.268121],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d740615ea59303ed13d18a3bd9ddf4be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e846f2cdc3a6996f84abb3ab70b94de = $(`<div id="html_0e846f2cdc3a6996f84abb3ab70b94de" style="width: 100.0%; height: 100.0%;">North Little Rock High School (2017)</div>`)[0];
+                popup_d740615ea59303ed13d18a3bd9ddf4be.setContent(html_0e846f2cdc3a6996f84abb3ab70b94de);
+            
+        
+
+        circle_marker_189a43043cc4a2ce576cc17bc3b72ea1.bindPopup(popup_d740615ea59303ed13d18a3bd9ddf4be)
+        ;
+
+        
+    
+    
+            var circle_marker_5d13950465053d34ea52ffa7ea552a4a = L.circleMarker(
+                [47.519667, -117.19638],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_bb1f1d9587a96e18ce5923aeb7253b25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aaa4a9fae13f11678d356e7aecc6833d = $(`<div id="html_aaa4a9fae13f11678d356e7aecc6833d" style="width: 100.0%; height: 100.0%;">Freeman High School (2017)</div>`)[0];
+                popup_bb1f1d9587a96e18ce5923aeb7253b25.setContent(html_aaa4a9fae13f11678d356e7aecc6833d);
+            
+        
+
+        circle_marker_5d13950465053d34ea52ffa7ea552a4a.bindPopup(popup_bb1f1d9587a96e18ce5923aeb7253b25)
+        ;
+
+        
+    
+    
+            var circle_marker_3c723c63f9b7a6f96172be7eb62a6834 = L.circleMarker(
+                [39.474405, -88.386955],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c728df854b9fddffe1aa747032253c19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c633e38490237c320dd38b165cac7a6 = $(`<div id="html_1c633e38490237c320dd38b165cac7a6" style="width: 100.0%; height: 100.0%;">Mattoon High School (2017)</div>`)[0];
+                popup_c728df854b9fddffe1aa747032253c19.setContent(html_1c633e38490237c320dd38b165cac7a6);
+            
+        
+
+        circle_marker_3c723c63f9b7a6f96172be7eb62a6834.bindPopup(popup_c728df854b9fddffe1aa747032253c19)
+        ;
+
+        
+    
+    
+            var circle_marker_8fda119b6ff6cff00875a8f6892247a7 = L.circleMarker(
+                [32.384835, -90.171424],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_50d073213e2814f6e489941a0cc60531 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_262b742fa6a933ffff01e131efe01fc9 = $(`<div id="html_262b742fa6a933ffff01e131efe01fc9" style="width: 100.0%; height: 100.0%;">Callaway High School (2017)</div>`)[0];
+                popup_50d073213e2814f6e489941a0cc60531.setContent(html_262b742fa6a933ffff01e131efe01fc9);
+            
+        
+
+        circle_marker_8fda119b6ff6cff00875a8f6892247a7.bindPopup(popup_50d073213e2814f6e489941a0cc60531)
+        ;
+
+        
+    
+    
+            var circle_marker_7e693639dc4317ae0da722a833e0aa45 = L.circleMarker(
+                [37.979064, -84.511854],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_25e6109147dffa986154d77630296794 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c53d177a7bf750588b1cea9f67e028d = $(`<div id="html_0c53d177a7bf750588b1cea9f67e028d" style="width: 100.0%; height: 100.0%;">Southern Middle School (2017)</div>`)[0];
+                popup_25e6109147dffa986154d77630296794.setContent(html_0c53d177a7bf750588b1cea9f67e028d);
+            
+        
+
+        circle_marker_7e693639dc4317ae0da722a833e0aa45.bindPopup(popup_25e6109147dffa986154d77630296794)
+        ;
+
+        
+    
+    
+            var circle_marker_0e0ab455ff39385e025cfc2d825de0d3 = L.circleMarker(
+                [35.939076, -77.834874],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_5828c8752f40d8d454f8dcc23d32a59b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd848a936ffea8d2c1850f068ff96422 = $(`<div id="html_cd848a936ffea8d2c1850f068ff96422" style="width: 100.0%; height: 100.0%;">Rocky Mount High School (2017)</div>`)[0];
+                popup_5828c8752f40d8d454f8dcc23d32a59b.setContent(html_cd848a936ffea8d2c1850f068ff96422);
+            
+        
+
+        circle_marker_0e0ab455ff39385e025cfc2d825de0d3.bindPopup(popup_5828c8752f40d8d454f8dcc23d32a59b)
+        ;
+
+        
+    
+    
+            var circle_marker_e577a91879b8b6bfb4cc94b691b4981c = L.circleMarker(
+                [42.739616, -84.524561],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d48c0b9b2601fef94cb1a95426a6ed12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd9b9d7eea66acccfbbffdd2fc5bd70f = $(`<div id="html_dd9b9d7eea66acccfbbffdd2fc5bd70f" style="width: 100.0%; height: 100.0%;">Pattengill Academy (2017)</div>`)[0];
+                popup_d48c0b9b2601fef94cb1a95426a6ed12.setContent(html_dd9b9d7eea66acccfbbffdd2fc5bd70f);
+            
+        
+
+        circle_marker_e577a91879b8b6bfb4cc94b691b4981c.bindPopup(popup_d48c0b9b2601fef94cb1a95426a6ed12)
+        ;
+
+        
+    
+    
+            var circle_marker_e99a0268064d4a3352cafccd1dfdc28a = L.circleMarker(
+                [33.59134, -84.516471],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d991bef10574fae0ef28f3f8e4cea60f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_59290d3b64ab3f9f1d74dc6537b384d2 = $(`<div id="html_59290d3b64ab3f9f1d74dc6537b384d2" style="width: 100.0%; height: 100.0%;">Banneker High School (2017)</div>`)[0];
+                popup_d991bef10574fae0ef28f3f8e4cea60f.setContent(html_59290d3b64ab3f9f1d74dc6537b384d2);
+            
+        
+
+        circle_marker_e99a0268064d4a3352cafccd1dfdc28a.bindPopup(popup_d991bef10574fae0ef28f3f8e4cea60f)
+        ;
+
+        
+    
+    
+            var circle_marker_0380190b1682d6b73a3a0948352c04e9 = L.circleMarker(
+                [40.015716, -122.398455],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_1c0a1bc6c593481cb2fdab6ddecb9279 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41d0f2251ab114a01c12f0f97992c181 = $(`<div id="html_41d0f2251ab114a01c12f0f97992c181" style="width: 100.0%; height: 100.0%;">Rancho Tehama Elementary School (2017)</div>`)[0];
+                popup_1c0a1bc6c593481cb2fdab6ddecb9279.setContent(html_41d0f2251ab114a01c12f0f97992c181);
+            
+        
+
+        circle_marker_0380190b1682d6b73a3a0948352c04e9.bindPopup(popup_1c0a1bc6c593481cb2fdab6ddecb9279)
+        ;
+
+        
+    
+    
+            var circle_marker_95cc428b381114e0a9951e1b933fa3a9 = L.circleMarker(
+                [36.820718, -107.990243],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_8711f091a0c2f67cfad84f0ac24778dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_394ead0485b90187adf6db5d40803c0f = $(`<div id="html_394ead0485b90187adf6db5d40803c0f" style="width: 100.0%; height: 100.0%;">Aztec High School (2017)</div>`)[0];
+                popup_8711f091a0c2f67cfad84f0ac24778dc.setContent(html_394ead0485b90187adf6db5d40803c0f);
+            
+        
+
+        circle_marker_95cc428b381114e0a9951e1b933fa3a9.bindPopup(popup_8711f091a0c2f67cfad84f0ac24778dc)
+        ;
+
+        
+    
+    
+            var circle_marker_41d5343680cb30916b53962ec07a335a = L.circleMarker(
+                [40.116662, -88.252835],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_74b4f29439aad69438b0d8826b12f19b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d27b4cfbb0b513e77d596a0f956349b = $(`<div id="html_2d27b4cfbb0b513e77d596a0f956349b" style="width: 100.0%; height: 100.0%;">Champaign Central High School (2017)</div>`)[0];
+                popup_74b4f29439aad69438b0d8826b12f19b.setContent(html_2d27b4cfbb0b513e77d596a0f956349b);
+            
+        
+
+        circle_marker_41d5343680cb30916b53962ec07a335a.bindPopup(popup_74b4f29439aad69438b0d8826b12f19b)
+        ;
+
+        
+    
+    
+            var circle_marker_4abcc72af9351d33a30489df0c97a1ba = L.circleMarker(
+                [36.31874, -119.658392],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ab1cde501108720b7fc3ee65c68ab264 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0bb1868cff6c05c4e46df3834555ee8 = $(`<div id="html_a0bb1868cff6c05c4e46df3834555ee8" style="width: 100.0%; height: 100.0%;">Roosevelt Elementary (2017)</div>`)[0];
+                popup_ab1cde501108720b7fc3ee65c68ab264.setContent(html_a0bb1868cff6c05c4e46df3834555ee8);
+            
+        
+
+        circle_marker_4abcc72af9351d33a30489df0c97a1ba.bindPopup(popup_ab1cde501108720b7fc3ee65c68ab264)
+        ;
+
+        
+    
+    
+            var circle_marker_0b50b77dcb5af16212e657f01b047bca = L.circleMarker(
+                [43.098421, -83.715607],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4457def525a5d160c8851ea7c644beb2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d88c0c526fdd2a745bbf977328c6a83 = $(`<div id="html_1d88c0c526fdd2a745bbf977328c6a83" style="width: 100.0%; height: 100.0%;">Beecher High School (2017)</div>`)[0];
+                popup_4457def525a5d160c8851ea7c644beb2.setContent(html_1d88c0c526fdd2a745bbf977328c6a83);
+            
+        
+
+        circle_marker_0b50b77dcb5af16212e657f01b047bca.bindPopup(popup_4457def525a5d160c8851ea7c644beb2)
+        ;
+
+        
+    
+    
+            var circle_marker_3c871665329958daa98c2624f8fe0f28 = L.circleMarker(
+                [32.181129, -96.878968],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_0fe2c754b1905c4372b16a764d3fce50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0f0e5f8c251b76f644d48810e234ab30 = $(`<div id="html_0f0e5f8c251b76f644d48810e234ab30" style="width: 100.0%; height: 100.0%;">Italy High School (2018)</div>`)[0];
+                popup_0fe2c754b1905c4372b16a764d3fce50.setContent(html_0f0e5f8c251b76f644d48810e234ab30);
+            
+        
+
+        circle_marker_3c871665329958daa98c2624f8fe0f28.bindPopup(popup_0fe2c754b1905c4372b16a764d3fce50)
+        ;
+
+        
+    
+    
+            var circle_marker_dc61eb371d6447da8436213205b88573 = L.circleMarker(
+                [36.912835, -88.332917],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_bcc013c6d3538a0eb76f2df9df0c4444 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8904098b4ddcc593015548d1faf34192 = $(`<div id="html_8904098b4ddcc593015548d1faf34192" style="width: 100.0%; height: 100.0%;">Marshall County High School (2018)</div>`)[0];
+                popup_bcc013c6d3538a0eb76f2df9df0c4444.setContent(html_8904098b4ddcc593015548d1faf34192);
+            
+        
+
+        circle_marker_dc61eb371d6447da8436213205b88573.bindPopup(popup_bcc013c6d3538a0eb76f2df9df0c4444)
+        ;
+
+        
+    
+    
+            var circle_marker_d3bf788adb27aac6ac3ac9568979491c = L.circleMarker(
+                [40.042773, -75.043126],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_b217f6f3a592753099048b6b4f13e39d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdfbdb198306b098ff5ff98ed736aee7 = $(`<div id="html_fdfbdb198306b098ff5ff98ed736aee7" style="width: 100.0%; height: 100.0%;">Lincoln High School (2018)</div>`)[0];
+                popup_b217f6f3a592753099048b6b4f13e39d.setContent(html_fdfbdb198306b098ff5ff98ed736aee7);
+            
+        
+
+        circle_marker_d3bf788adb27aac6ac3ac9568979491c.bindPopup(popup_b217f6f3a592753099048b6b4f13e39d)
+        ;
+
+        
+    
+    
+            var circle_marker_4fdc489e3724114f80b612690d515530 = L.circleMarker(
+                [34.061886, -118.262999],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_5997707c7724273606f27e033a50c53f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d8b521a230ce3e4bf6be4fffd90bd035 = $(`<div id="html_d8b521a230ce3e4bf6be4fffd90bd035" style="width: 100.0%; height: 100.0%;">Sal Castro Middle School (2018)</div>`)[0];
+                popup_5997707c7724273606f27e033a50c53f.setContent(html_d8b521a230ce3e4bf6be4fffd90bd035);
+            
+        
+
+        circle_marker_4fdc489e3724114f80b612690d515530.bindPopup(popup_5997707c7724273606f27e033a50c53f)
+        ;
+
+        
+    
+    
+            var circle_marker_363c037648808f6c46e5d1c3fcf87d08 = L.circleMarker(
+                [38.797563, -76.992311],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_f135c5c1e87f7b9339de8f711043f683 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8f094abf529a8bc6b9131c7873a2d5db = $(`<div id="html_8f094abf529a8bc6b9131c7873a2d5db" style="width: 100.0%; height: 100.0%;">Oxon Hill High School (2018)</div>`)[0];
+                popup_f135c5c1e87f7b9339de8f711043f683.setContent(html_8f094abf529a8bc6b9131c7873a2d5db);
+            
+        
+
+        circle_marker_363c037648808f6c46e5d1c3fcf87d08.bindPopup(popup_f135c5c1e87f7b9339de8f711043f683)
+        ;
+
+        
+    
+    
+            var circle_marker_d832180b268f18ac05fe01a8fc946186 = L.circleMarker(
+                [36.164123, -86.814874],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_58985f21b895fc002a4b28b6ed93c0c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_378522bacc41c8ef75e3ba7f2f29b8ae = $(`<div id="html_378522bacc41c8ef75e3ba7f2f29b8ae" style="width: 100.0%; height: 100.0%;">Pearl-Cohn Entertainment Magnet High School (2018)</div>`)[0];
+                popup_58985f21b895fc002a4b28b6ed93c0c3.setContent(html_378522bacc41c8ef75e3ba7f2f29b8ae);
+            
+        
+
+        circle_marker_d832180b268f18ac05fe01a8fc946186.bindPopup(popup_58985f21b895fc002a4b28b6ed93c0c3)
+        ;
+
+        
+    
+    
+            var circle_marker_3658029e7644bb52ae22ab536dcf0475 = L.circleMarker(
+                [26.304429, -80.268717],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_0135baab9006b77dbc05dcd490bdff7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f72184960b0bb88c0d8bff79f506b3e2 = $(`<div id="html_f72184960b0bb88c0d8bff79f506b3e2" style="width: 100.0%; height: 100.0%;">Marjory Stoneman Douglas High School (2018)</div>`)[0];
+                popup_0135baab9006b77dbc05dcd490bdff7b.setContent(html_f72184960b0bb88c0d8bff79f506b3e2);
+            
+        
+
+        circle_marker_3658029e7644bb52ae22ab536dcf0475.bindPopup(popup_0135baab9006b77dbc05dcd490bdff7b)
+        ;
+
+        
+    
+    
+            var circle_marker_6a4355f4972aaf4de8ce740284c08a65 = L.circleMarker(
+                [33.612911, -86.681986],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4f71f55831f19833ab9ac4b77fda1ee4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0550bac35723c121574aa3f62f14e291 = $(`<div id="html_0550bac35723c121574aa3f62f14e291" style="width: 100.0%; height: 100.0%;">Huffman High School (2018)</div>`)[0];
+                popup_4f71f55831f19833ab9ac4b77fda1ee4.setContent(html_0550bac35723c121574aa3f62f14e291);
+            
+        
+
+        circle_marker_6a4355f4972aaf4de8ce740284c08a65.bindPopup(popup_4f71f55831f19833ab9ac4b77fda1ee4)
+        ;
+
+        
+    
+    
+            var circle_marker_d16f3a21efd8a038a456c108c9c47b55 = L.circleMarker(
+                [38.247434, -76.487496],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_fe187e1c192791f1653759582562cd95 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1cda2daf67853f9f4d94d53b47c2eacf = $(`<div id="html_1cda2daf67853f9f4d94d53b47c2eacf" style="width: 100.0%; height: 100.0%;">Great Mills High School (2018)</div>`)[0];
+                popup_fe187e1c192791f1653759582562cd95.setContent(html_1cda2daf67853f9f4d94d53b47c2eacf);
+            
+        
+
+        circle_marker_d16f3a21efd8a038a456c108c9c47b55.bindPopup(popup_fe187e1c192791f1653759582562cd95)
+        ;
+
+        
+    
+    
+            var circle_marker_ba5a14dd673ffe4b4e9c5ade8ae0fbc0 = L.circleMarker(
+                [43.052839, -74.364074],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_2f59e64f4fe2206e37e3f53b3d63c1a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc5eaed23ace6564e122e9944057b013 = $(`<div id="html_dc5eaed23ace6564e122e9944057b013" style="width: 100.0%; height: 100.0%;">Gloversville Middle School (2018)</div>`)[0];
+                popup_2f59e64f4fe2206e37e3f53b3d63c1a1.setContent(html_dc5eaed23ace6564e122e9944057b013);
+            
+        
+
+        circle_marker_ba5a14dd673ffe4b4e9c5ade8ae0fbc0.bindPopup(popup_2f59e64f4fe2206e37e3f53b3d63c1a1)
+        ;
+
+        
+    
+    
+            var circle_marker_1fa25a184517f42566fb8d2e25cf9ce3 = L.circleMarker(
+                [38.972618, -94.449085],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e894649ef5494d55a0f05c4490c31c4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04b011b3a94d398c4f967824caaceeb4 = $(`<div id="html_04b011b3a94d398c4f967824caaceeb4" style="width: 100.0%; height: 100.0%;">Raytown South Middle School (2018)</div>`)[0];
+                popup_e894649ef5494d55a0f05c4490c31c4d.setContent(html_04b011b3a94d398c4f967824caaceeb4);
+            
+        
+
+        circle_marker_1fa25a184517f42566fb8d2e25cf9ce3.bindPopup(popup_e894649ef5494d55a0f05c4490c31c4d)
+        ;
+
+        
+    
+    
+            var circle_marker_9d54fd30253a636541204864eef9979f = L.circleMarker(
+                [29.14362, -82.066682],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_505181357f558bb07479df53a801a685 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4f184582df26e576116bbd408efe60f = $(`<div id="html_f4f184582df26e576116bbd408efe60f" style="width: 100.0%; height: 100.0%;">Forest High School (2018)</div>`)[0];
+                popup_505181357f558bb07479df53a801a685.setContent(html_f4f184582df26e576116bbd408efe60f);
+            
+        
+
+        circle_marker_9d54fd30253a636541204864eef9979f.bindPopup(popup_505181357f558bb07479df53a801a685)
+        ;
+
+        
+    
+    
+            var circle_marker_8f877184442c9c166e48944a491f3e47 = L.circleMarker(
+                [34.592148, -118.175852],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_4202b7e47a3605374754a4d37d193ce3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_19fe05646c6ebdc5a5b00c058e895e53 = $(`<div id="html_19fe05646c6ebdc5a5b00c058e895e53" style="width: 100.0%; height: 100.0%;">Highland High School (2018)</div>`)[0];
+                popup_4202b7e47a3605374754a4d37d193ce3.setContent(html_19fe05646c6ebdc5a5b00c058e895e53);
+            
+        
+
+        circle_marker_8f877184442c9c166e48944a491f3e47.bindPopup(popup_4202b7e47a3605374754a4d37d193ce3)
+        ;
+
+        
+    
+    
+            var circle_marker_6c20d9c3fb46685756b6ac8acc59e9e9 = L.circleMarker(
+                [33.554474, -84.310484],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_cf6058248869dbd1dd1198e0a4d7ee25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_70cfaa747baf8a2c04635c7990378c35 = $(`<div id="html_70cfaa747baf8a2c04635c7990378c35" style="width: 100.0%; height: 100.0%;">Mount Zion High School (2018)</div>`)[0];
+                popup_cf6058248869dbd1dd1198e0a4d7ee25.setContent(html_70cfaa747baf8a2c04635c7990378c35);
+            
+        
+
+        circle_marker_6c20d9c3fb46685756b6ac8acc59e9e9.bindPopup(popup_cf6058248869dbd1dd1198e0a4d7ee25)
+        ;
+
+        
+    
+    
+            var circle_marker_2b68ea053af67ca539aab22e5f80ad56 = L.circleMarker(
+                [29.392106, -95.141171],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_d5506c1331bbacaba341018e84141e93 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f33ec6cb03dc20a849a0470aacbace1b = $(`<div id="html_f33ec6cb03dc20a849a0470aacbace1b" style="width: 100.0%; height: 100.0%;">Santa Fe High School (2018)</div>`)[0];
+                popup_d5506c1331bbacaba341018e84141e93.setContent(html_f33ec6cb03dc20a849a0470aacbace1b);
+            
+        
+
+        circle_marker_2b68ea053af67ca539aab22e5f80ad56.bindPopup(popup_d5506c1331bbacaba341018e84141e93)
+        ;
+
+        
+    
+    
+            var circle_marker_2f9c4cfc6840152c518c15e51179120a = L.circleMarker(
+                [40.077165, -86.031354],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_825cf2c81298411fa67f4b3231d43f12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff26684f736ec361c1d1338811269457 = $(`<div id="html_ff26684f736ec361c1d1338811269457" style="width: 100.0%; height: 100.0%;">Noblesville West Middle School (2018)</div>`)[0];
+                popup_825cf2c81298411fa67f4b3231d43f12.setContent(html_ff26684f736ec361c1d1338811269457);
+            
+        
+
+        circle_marker_2f9c4cfc6840152c518c15e51179120a.bindPopup(popup_825cf2c81298411fa67f4b3231d43f12)
+        ;
+
+        
+    
+    
+            var circle_marker_bffad7fcd1c04b337c0e61902da904a0 = L.circleMarker(
+                [32.779362, -96.689761],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_aa6f72bac06ca7b776b994e77754ea06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c4eea8b07c7109680aed1d299611287 = $(`<div id="html_1c4eea8b07c7109680aed1d299611287" style="width: 100.0%; height: 100.0%;">Skyline High School (2018)</div>`)[0];
+                popup_aa6f72bac06ca7b776b994e77754ea06.setContent(html_1c4eea8b07c7109680aed1d299611287);
+            
+        
+
+        circle_marker_bffad7fcd1c04b337c0e61902da904a0.bindPopup(popup_aa6f72bac06ca7b776b994e77754ea06)
+        ;
+
+        
+    
+    
+            var circle_marker_2ab647cbfe64edafeae8b9fd9f6bb190 = L.circleMarker(
+                [39.423364, -76.286196],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_faf4eab115e8069cead5c2649ede2b12 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9e6d5ededcb2e3074580bbf7e9a6eddc = $(`<div id="html_9e6d5ededcb2e3074580bbf7e9a6eddc" style="width: 100.0%; height: 100.0%;">Edgewood High School (2018)</div>`)[0];
+                popup_faf4eab115e8069cead5c2649ede2b12.setContent(html_9e6d5ededcb2e3074580bbf7e9a6eddc);
+            
+        
+
+        circle_marker_2ab647cbfe64edafeae8b9fd9f6bb190.bindPopup(popup_faf4eab115e8069cead5c2649ede2b12)
+        ;
+
+        
+    
+    
+            var circle_marker_76e379028efa1ffa179937f296bbeda2 = L.circleMarker(
+                [39.417662, -75.04217],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_9241419ad637a5acbd4e9a8fbf0e2125 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a16eb3be0abeb5e8842aadde1e5d31a9 = $(`<div id="html_a16eb3be0abeb5e8842aadde1e5d31a9" style="width: 100.0%; height: 100.0%;">Lakeside Middle School (2018)</div>`)[0];
+                popup_9241419ad637a5acbd4e9a8fbf0e2125.setContent(html_a16eb3be0abeb5e8842aadde1e5d31a9);
+            
+        
+
+        circle_marker_76e379028efa1ffa179937f296bbeda2.bindPopup(popup_9241419ad637a5acbd4e9a8fbf0e2125)
+        ;
+
+        
+    
+    
+            var circle_marker_872e0f3886786fbaf1912eb338ff41b1 = L.circleMarker(
+                [36.047367, -86.598953],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_e15a285fa68202c7c25eba6248bfcaa6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8e5af8fc3ae88e0aeaefd1c54d1b25cc = $(`<div id="html_8e5af8fc3ae88e0aeaefd1c54d1b25cc" style="width: 100.0%; height: 100.0%;">Antioch High School (2018)</div>`)[0];
+                popup_e15a285fa68202c7c25eba6248bfcaa6.setContent(html_8e5af8fc3ae88e0aeaefd1c54d1b25cc);
+            
+        
+
+        circle_marker_872e0f3886786fbaf1912eb338ff41b1.bindPopup(popup_e15a285fa68202c7c25eba6248bfcaa6)
+        ;
+
+        
+    
+    
+            var circle_marker_e416b4c4029c3e2a7186f912b0367942 = L.circleMarker(
+                [26.652514, -80.179645],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_da992f5e796f60b3a90b9228a9e809b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c63b745c485d8bf1bb8a8125e0016a5a = $(`<div id="html_c63b745c485d8bf1bb8a8125e0016a5a" style="width: 100.0%; height: 100.0%;">Palm Beach Central High School (2018)</div>`)[0];
+                popup_da992f5e796f60b3a90b9228a9e809b8.setContent(html_c63b745c485d8bf1bb8a8125e0016a5a);
+            
+        
+
+        circle_marker_e416b4c4029c3e2a7186f912b0367942.bindPopup(popup_da992f5e796f60b3a90b9228a9e809b8)
+        ;
+
+        
+    
+    
+            var circle_marker_e3f19e99cdecbe7b043d0953e884348e = L.circleMarker(
+                [30.382218, -81.709708],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_ee6fa092a2d9eaf950dfe5df894ab6dc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8bb342c72797333d99f9196eed1b9d71 = $(`<div id="html_8bb342c72797333d99f9196eed1b9d71" style="width: 100.0%; height: 100.0%;">Raines High School (2018)</div>`)[0];
+                popup_ee6fa092a2d9eaf950dfe5df894ab6dc.setContent(html_8bb342c72797333d99f9196eed1b9d71);
+            
+        
+
+        circle_marker_e3f19e99cdecbe7b043d0953e884348e.bindPopup(popup_ee6fa092a2d9eaf950dfe5df894ab6dc)
+        ;
+
+        
+    
+    
+            var circle_marker_cdf0d897d1c3b3a514650346a6982c22 = L.circleMarker(
+                [36.233566, -115.135695],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_14f88daf6608c1697ba91c363e757ee3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_431eab7c7885e680ff3fe9f2cb9bac61 = $(`<div id="html_431eab7c7885e680ff3fe9f2cb9bac61" style="width: 100.0%; height: 100.0%;">Canyon Springs High School (2018)</div>`)[0];
+                popup_14f88daf6608c1697ba91c363e757ee3.setContent(html_431eab7c7885e680ff3fe9f2cb9bac61);
+            
+        
+
+        circle_marker_cdf0d897d1c3b3a514650346a6982c22.bindPopup(popup_14f88daf6608c1697ba91c363e757ee3)
+        ;
+
+        
+    
+    
+            var circle_marker_63ad6873e83a1de53929abad8888cd03 = L.circleMarker(
+                [33.035521, -96.858636],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_9197b78598e71f1d372b129b155ba614 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c208e77599e131a96437c0f769ed64b = $(`<div id="html_6c208e77599e131a96437c0f769ed64b" style="width: 100.0%; height: 100.0%;">Hebron High School (2018)</div>`)[0];
+                popup_9197b78598e71f1d372b129b155ba614.setContent(html_6c208e77599e131a96437c0f769ed64b);
+            
+        
+
+        circle_marker_63ad6873e83a1de53929abad8888cd03.bindPopup(popup_9197b78598e71f1d372b129b155ba614)
+        ;
+
+        
+    
+    
+            var circle_marker_a10630f4e1bf7528047afd85b250e654 = L.circleMarker(
+                [61.213281, -149.881113],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_c1c58a1a6df33d9d1ce0dde4976e6f7f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72625b69e3b012d834af6c1d02c9538f = $(`<div id="html_72625b69e3b012d834af6c1d02c9538f" style="width: 100.0%; height: 100.0%;">Denali Elementary School (2018)</div>`)[0];
+                popup_c1c58a1a6df33d9d1ce0dde4976e6f7f.setContent(html_72625b69e3b012d834af6c1d02c9538f);
+            
+        
+
+        circle_marker_a10630f4e1bf7528047afd85b250e654.bindPopup(popup_c1c58a1a6df33d9d1ce0dde4976e6f7f)
+        ;
+
+        
+    
+    
+            var circle_marker_1293f5dc5e19202f03d2fff2d9c98ecc = L.circleMarker(
+                [37.471892, -77.378427],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_813250f60ad95cc7eb61231fa563ac91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97c048ea12bc18874fc5bef3324c41f6 = $(`<div id="html_97c048ea12bc18874fc5bef3324c41f6" style="width: 100.0%; height: 100.0%;">Varina High School (2018)</div>`)[0];
+                popup_813250f60ad95cc7eb61231fa563ac91.setContent(html_97c048ea12bc18874fc5bef3324c41f6);
+            
+        
+
+        circle_marker_1293f5dc5e19202f03d2fff2d9c98ecc.bindPopup(popup_813250f60ad95cc7eb61231fa563ac91)
+        ;
+
+        
+    
+    
+            var circle_marker_54d000a2f1f437d19e90cd5eee02f480 = L.circleMarker(
+                [35.120282, -80.691593],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_74face3e116899f7941c70ab79f6331b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9fddd60d2875b01548f79751c62cbbfe = $(`<div id="html_9fddd60d2875b01548f79751c62cbbfe" style="width: 100.0%; height: 100.0%;">Butler High School (2018)</div>`)[0];
+                popup_74face3e116899f7941c70ab79f6331b.setContent(html_9fddd60d2875b01548f79751c62cbbfe);
+            
+        
+
+        circle_marker_54d000a2f1f437d19e90cd5eee02f480.bindPopup(popup_74face3e116899f7941c70ab79f6331b)
+        ;
+
+        
+    
+    
+            var circle_marker_38aad3364138ff37fdb98e8d728464bb = L.circleMarker(
+                [36.826811, -76.382449],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_3717d1c44e5327ceca4b0ddf809fdeb1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_48cab7ea30cb9cbef859a05719d32a75 = $(`<div id="html_48cab7ea30cb9cbef859a05719d32a75" style="width: 100.0%; height: 100.0%;">Simonsdale Elementary School (2018)</div>`)[0];
+                popup_3717d1c44e5327ceca4b0ddf809fdeb1.setContent(html_48cab7ea30cb9cbef859a05719d32a75);
+            
+        
+
+        circle_marker_38aad3364138ff37fdb98e8d728464bb.bindPopup(popup_3717d1c44e5327ceca4b0ddf809fdeb1)
+        ;
+
+        
+    
+    
+            var circle_marker_4bb070afce7d2778d63f4b7e7e6aceb3 = L.circleMarker(
+                [36.784261, -83.229837],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 3, "stroke": true, "weight": 3}
+            ).addTo(map_9e502643d6d0be730508da670d504bea);
+        
+    
+        var popup_95f93a5fb6ae9aec176eb909576c1c41 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0a4f292d75aabc2018df8b79799ce1c = $(`<div id="html_f0a4f292d75aabc2018df8b79799ce1c" style="width: 100.0%; height: 100.0%;">Cawood Elementary School (2018)</div>`)[0];
+                popup_95f93a5fb6ae9aec176eb909576c1c41.setContent(html_f0a4f292d75aabc2018df8b79799ce1c);
+            
+        
+
+        circle_marker_4bb070afce7d2778d63f4b7e7e6aceb3.bindPopup(popup_95f93a5fb6ae9aec176eb909576c1c41)
+        ;
+
+        
+    
+</script>
+</html>
