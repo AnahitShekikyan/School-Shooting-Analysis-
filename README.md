@@ -57,9 +57,8 @@ The work aims to address a critical societal issue, generate public interest, pr
 
 ## Project Structure
 
-
 ---
 ## Interactive Map
 Explore the interactive map, that visualizes the geographic distribution of school shootings across the U.S.
-[View the Interactive Map](file:///C:/Users/annas/Downloads/School%20Shooting%20Dataset/notebooks/school_shootings_map.html)
+[View the Interactive Map] (file:///C:/Users/annas/Downloads/School%20Shooting%20Dataset/notebooks/school_shootings_map.html)
 
