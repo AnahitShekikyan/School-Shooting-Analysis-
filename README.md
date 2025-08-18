@@ -5,7 +5,6 @@ This project provides an **exploratory and predictive analysis** of U.S. school 
 The work aims to address a critical societal issue, generate public interest, promote interdisciplinary collaboration, and contribute to real-world awareness.
 
 ---
-
 ## Objectives
 - Identify **patterns and similarities** among incidents.
 - Detect **changes in frequency and distribution** over time.
@@ -13,7 +12,6 @@ The work aims to address a critical societal issue, generate public interest, pr
 - Experiment with **predictive modeling** approaches (clustering, time series).
 
 ---
-
 ## Data Source
 **Dataset**: [School Shooting Data (Kaggle)](https://www.kaggle.com/)  
 **Provider**: CNN (compiled from open-source databases, news reports, police records, school websites, and Northwestern Institute on Complex Systems (NICO) data 2009–2013)
@@ -27,7 +25,6 @@ The work aims to address a critical societal issue, generate public interest, pr
 **License**: MIT License  
 
 ---
-
 ## Methodology
 1. **Exploratory Data Analysis (EDA)**  
    - Statistical summaries  
@@ -45,7 +42,6 @@ The work aims to address a critical societal issue, generate public interest, pr
    - Cluster plots for insights  
 
 ---
-
 ## Tools and Libraries
 - Python 3.x  
 - Pandas, NumPy  
@@ -54,9 +50,20 @@ The work aims to address a critical societal issue, generate public interest, pr
 - Jupyter Notebook  
 
 ---
-
 ## Project Structure
-
+├── data/ # Dataset(s) used for analysis (raw or cleaned)
+│ └── school_shootings.csv
+│
+├── notebooks/ # Jupyter notebooks
+│ └── School_Shooting_Analysis.ipynb
+│
+├── reports/ # Final outputs
+│ └── School_Shooting_Analysis.pdf
+│
+├── visuals/ # Interactive visualizations
+│ └── school_shootings_map.html
+│
+└── README.md # Project documentation
 ---
 ## Interactive Map
 Explore the interactive map, that visualizes the geographic distribution of school shootings across the U.S.
