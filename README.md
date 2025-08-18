@@ -51,19 +51,15 @@ The work aims to address a critical societal issue, generate public interest, pr
 
 ---
 ## Project Structure
-├── data/ # Dataset(s) used for analysis (raw or cleaned)
-│ └── school_shootings.csv
-│
-├── notebooks/ # Jupyter notebooks
-│ └── School_Shooting_Analysis.ipynb
-│
-├── reports/ # Final outputs
-│ └── School_Shooting_Analysis.pdf
-│
-├── visuals/ # Interactive visualizations
-│ └── school_shootings_map.html
-│
-└── README.md # Project documentation
+
+| Folder / File                     | Description                                |
+|-----------------------------------|--------------------------------------------|
+| `data/school_shootings.csv`       | Dataset(s) used for analysis               |
+| `notebooks/School_Shooting_Analysis.ipynb` | Jupyter notebook                     |
+| `reports/School_Shooting_Analysis.pdf`     | Final PDF output                      |
+| `visuals/school_shootings_map.html`        | Interactive visualization (map)       |
+| `README.md`                       | Project documentation                      |
+
 ---
 ## Interactive Map
 Explore the interactive map, that visualizes the geographic distribution of school shootings across the U.S.
